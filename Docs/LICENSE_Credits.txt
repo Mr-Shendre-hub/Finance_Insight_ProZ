@@ -1,0 +1,12 @@
+© 2025 © 2025 Siddharth R Shendre
+All rights reserved.
+
+Project: Financial Transaction Analysis and Anomaly Detection Dashboard
+Repository: Finance_Insight_ProZ
+
+Credits:
+- Dataset: Publicly available / synthetic personal finance transactions (used for educational purposes)
+- Tools: Microsoft Excel, PostgreSQL, Power BI
+- Assistance: Strategic guidance from OpenAI ChatGPT (used selectively)
+
+This project is intended for educational, portfolio, and demonstrative purposes only.

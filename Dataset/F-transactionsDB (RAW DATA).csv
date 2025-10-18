@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Category,Sub_Category,Type,Payment_Method,Merchant,Amount,Running_Balance,Location
+T0001,12-10-2020,Revenue,Other Income,Credit,Cheque,Walmart,2993.41,12993.41,New York
+T0002,02-03-2020,Revenue,Sales,Credit,Credit Card,Starbucks,3049.89,16043.3,Dubai
+T0003,11-02-2021,Liabilities,Loans,Debit,UPI,Uber,1463.13,14580.17,New York
+T0004,22-11-2020,Liabilities,Accounts Payable,Debit,Bank Transfer,Apple,1155.04,13425.13,Mumbai
+T0005,28-07-2020,Revenue,Service Income,Credit,Cash,Microsoft,4252.72,17677.85,Dubai
+T0006,25-06-2021,Revenue,Other Income,Credit,UPI,Starbucks,711.65,18389.5,Sydney
+T0007,10-06-2020,Assets,Equipment,Debit,Cheque,Microsoft,2929.03,15460.47,Singapore
+T0008,22-05-2020,Revenue,Other Income,Credit,Credit Card,Google,4927.59,20388.06,London
+T0009,25-07-2020,Liabilities,Accounts Payable,Debit,UPI,Microsoft,897.01,19491.05,Mumbai
+T0010,05-03-2021,Assets,Equipment,Debit,Cash,Uber,3211.39,16279.66,Dubai
+T0011,16-05-2021,Expense,Marketing,Debit,UPI,Google,4948.66,11331,Singapore
+T0012,10-11-2023,Expense,Utilities,Debit,Cash,Tesla,4126.83,7204.17,Mumbai
+T0013,01-04-2022,Assets,Cash,Debit,Credit Card,Uber,4394.2,2809.97,Mumbai
+T0014,11-03-2021,Liabilities,Accounts Payable,Debit,UPI,Apple,1397.91,1412.06,London
+T0015,23-02-2023,Assets,Equipment,Debit,Cheque,Nike,4499.33,-3087.27,Sydney
+T0016,11-01-2022,Expense,Rent,Debit,Cheque,Adidas,545.46,-3632.73,New York
+T0017,12-08-2020,Expense,Rent,Debit,UPI,Uber,411.29,-4044.02,Sydney
+T0018,05-05-2023,Liabilities,Accounts Payable,Debit,Cheque,Amazon,3433.39,-7477.41,New York
+T0019,28-10-2023,Assets,Equipment,Debit,Bank Transfer,Walmart,1538.15,-9015.56,London
+T0020,18-07-2022,Revenue,Other Income,Credit,Bank Transfer,Starbucks,3833.61,-5181.95,Dubai
+T0021,05-08-2020,Assets,Equipment,Debit,Cheque,Uber,1074.66,-6256.61,Mumbai
+T0022,26-11-2020,Revenue,Other Income,Credit,Bank Transfer,Adidas,195.44,-6061.17,Mumbai
+T0023,21-09-2021,Expense,Salaries,Debit,Credit Card,Uber,4740.05,-10801.22,New York
+T0024,22-09-2022,Revenue,Other Income,Credit,Credit Card,Apple,3332.78,-7468.44,Dubai
+T0025,04-12-2020,Assets,Equipment,Debit,Cheque,Nike,4825.38,-12293.82,Dubai
+T0026,13-11-2023,Expense,Utilities,Debit,UPI,Microsoft,2246.69,-14540.51,Dubai
+T0027,13-07-2022,Revenue,Sales,Credit,Credit Card,Walmart,1756.62,-12783.89,Dubai
+T0028,08-02-2023,Expense,Miscellaneous,Debit,Credit Card,Amazon,447.87,-13231.76,Singapore
+T0029,30-04-2020,Expense,Salaries,Debit,Cash,Microsoft,447.2,-13678.96,London
+T0030,24-07-2021,Liabilities,Loans,Debit,Cheque,Apple,3644.43,-17323.39,Dubai
+T0031,26-03-2023,Liabilities,Loans,Debit,UPI,Nike,1033.01,-18356.4,New York
+T0032,11-09-2023,Liabilities,Accounts Payable,Debit,UPI,Nike,2388.42,-20744.82,Singapore
+T0033,20-04-2020,Revenue,Sales,Credit,UPI,Microsoft,4022.9,-16721.92,New York
+T0034,24-05-2021,Expense,Rent,Debit,Cheque,Adidas,786.89,-17508.81,London
+T0035,24-07-2021,Liabilities,Loans,Debit,Cash,Adidas,4059.31,-21568.12,Dubai
+T0036,19-07-2020,Revenue,Other Income,Credit,Cheque,Amazon,4848.08,-16720.04,London
+T0037,06-12-2020,Liabilities,Accounts Payable,Debit,UPI,Tesla,4336.79,-21056.83,New York
+T0038,03-12-2020,Liabilities,Loans,Debit,UPI,Google,4639.94,-25696.77,Sydney
+T0039,07-08-2021,Liabilities,Accounts Payable,Debit,Credit Card,Tesla,1553.87,-27250.64,New York
+T0040,01-04-2023,Revenue,Other Income,Credit,Bank Transfer,Amazon,345.7,-26904.94,Sydney
+T0041,26-10-2022,Expense,Salaries,Debit,Cheque,Walmart,4271.58,-31176.52,New York
+T0042,03-05-2023,Revenue,Other Income,Credit,Credit Card,Nike,687.44,-30489.08,Dubai
+T0043,19-05-2021,Revenue,Other Income,Credit,Cash,Nike,3321.13,-27167.95,Dubai
+T0044,06-12-2022,Assets,Inventory,Debit,Credit Card,Microsoft,1269.56,-28437.51,Sydney
+T0045,25-09-2020,Assets,Inventory,Debit,Bank Transfer,Walmart,145.65,-28583.16,Dubai
+T0046,27-02-2023,Revenue,Sales,Credit,Cheque,Tesla,2578.84,-26004.32,London
+T0047,15-12-2021,Revenue,Sales,Credit,Bank Transfer,Google,872.96,-25131.36,Dubai
+T0048,11-12-2023,Assets,Equipment,Debit,Cheque,Amazon,3372.53,-28503.89,Dubai
+T0049,05-09-2021,Revenue,Sales,Credit,Bank Transfer,Walmart,4459.59,-24044.3,Singapore
+T0050,07-02-2023,Expense,Utilities,Debit,Bank Transfer,Uber,1132.09,-25176.39,Mumbai
+T0051,20-02-2021,Assets,Equipment,Debit,UPI,Google,4536.15,-29712.54,New York
+T0052,08-07-2020,Liabilities,Accounts Payable,Debit,Cash,Amazon,1734.43,-31446.97,London
+T0053,28-07-2023,Assets,Cash,Debit,UPI,Starbucks,3557.77,-35004.74,Dubai
+T0054,20-01-2020,Revenue,Sales,Credit,Credit Card,Starbucks,276.54,-34728.2,Mumbai
+T0055,07-04-2023,Expense,Marketing,Debit,Credit Card,Amazon,1610.47,-36338.67,New York
+T0056,02-01-2022,Expense,Rent,Debit,Cash,Microsoft,3922.57,-40261.24,Sydney
+T0057,25-06-2023,Expense,Rent,Debit,Credit Card,Apple,4418.94,-44680.18,New York
+T0058,02-01-2021,Assets,Inventory,Debit,Credit Card,Google,880.07,-45560.25,Singapore
+T0059,09-08-2020,Liabilities,Loans,Debit,UPI,Tesla,1077.91,-46638.16,Sydney
+T0060,17-12-2021,Assets,Cash,Debit,Credit Card,Amazon,3334.16,-49972.32,Sydney
+T0061,03-11-2021,Assets,Cash,Debit,Bank Transfer,Microsoft,3243.26,-53215.58,Sydney
+T0062,23-10-2023,Assets,Cash,Debit,Cash,Google,974.98,-54190.56,Mumbai
+T0063,19-03-2020,Revenue,Other Income,Credit,UPI,Microsoft,3669.87,-50520.69,Mumbai
+T0064,12-06-2022,Revenue,Service Income,Credit,Cheque,Tesla,1348.14,-49172.55,Singapore
+T0065,12-06-2022,Revenue,Other Income,Credit,Cheque,Tesla,1884.69,-47287.86,New York
+T0066,22-09-2023,Assets,Equipment,Debit,Bank Transfer,Walmart,3626.8,-50914.66,Mumbai
+T0067,04-11-2022,Assets,Equipment,Debit,UPI,Microsoft,2071.76,-52986.42,Mumbai
+T0068,09-02-2023,Expense,Rent,Debit,UPI,Nike,3418.86,-56405.28,London
+T0069,14-06-2023,Assets,Inventory,Debit,Cheque,Amazon,1588.99,-57994.27,London
+T0070,30-05-2022,Assets,Inventory,Debit,UPI,Adidas,3410.57,-61404.84,Dubai
+T0071,27-08-2022,Expense,Salaries,Debit,Bank Transfer,Starbucks,3352.88,-64757.72,Dubai
+T0072,17-11-2021,Revenue,Sales,Credit,Bank Transfer,Tesla,4052.16,-60705.56,London
+T0073,20-02-2020,Revenue,Sales,Credit,UPI,Uber,4263.71,-56441.85,New York
+T0074,21-07-2022,Liabilities,Loans,Debit,UPI,Adidas,2058.3,-58500.15,London
+T0075,05-09-2023,Revenue,Sales,Credit,UPI,Tesla,961.84,-57538.31,Singapore
+T0076,26-11-2022,Liabilities,Loans,Debit,Cheque,Tesla,4595.6,-62133.91,New York
+T0077,23-07-2022,Expense,Marketing,Debit,Cheque,Starbucks,3017.72,-65151.63,Sydney
+T0078,08-06-2023,Liabilities,Accounts Payable,Debit,Credit Card,Adidas,2305.34,-67456.97,London
+T0079,29-07-2023,Assets,Equipment,Debit,UPI,Tesla,1445.53,-68902.5,New York
+T0080,08-08-2021,Expense,Utilities,Debit,Bank Transfer,Microsoft,4475.83,-73378.33,New York
+T0081,10-10-2020,Expense,Rent,Debit,UPI,Apple,3561.45,-76939.78,New York
+T0082,29-04-2022,Liabilities,Accounts Payable,Debit,Cheque,Adidas,2137.29,-79077.07,London
+T0083,10-05-2022,Liabilities,Loans,Debit,Cheque,Nike,2437.2,-81514.27,Mumbai
+T0084,03-09-2021,Liabilities,Accounts Payable,Debit,Cheque,Starbucks,4019.35,-85533.62,London
+T0085,26-09-2022,Expense,Utilities,Debit,UPI,Adidas,242.22,-85775.84,Mumbai
+T0086,01-10-2023,Liabilities,Loans,Debit,UPI,Apple,4905.54,-90681.38,Dubai
+T0087,25-02-2020,Liabilities,Loans,Debit,Cash,Nike,764.93,-91446.31,Sydney
+T0088,07-01-2021,Revenue,Service Income,Credit,UPI,Microsoft,1137.14,-90309.17,Mumbai
+T0089,22-11-2021,Liabilities,Accounts Payable,Debit,UPI,Google,4191.06,-94500.23,Sydney
+T0090,09-02-2020,Revenue,Service Income,Credit,Credit Card,Walmart,3928.04,-90572.19,Singapore
+T0091,23-03-2020,Revenue,Sales,Credit,Credit Card,Amazon,3144.54,-87427.65,London
+T0092,15-09-2020,Liabilities,Loans,Debit,Cheque,Tesla,2378.67,-89806.32,Mumbai
+T0093,25-01-2022,Expense,Miscellaneous,Debit,Cheque,Walmart,3911.18,-93717.5,London
+T0094,29-09-2021,Revenue,Other Income,Credit,Cash,Google,2921.4,-90796.1,Sydney
+T0095,23-03-2022,Expense,Salaries,Debit,Cheque,Tesla,599.32,-91395.42,Mumbai
+T0096,02-11-2023,Revenue,Other Income,Credit,Cash,Microsoft,2710.45,-88684.97,Singapore
+T0097,28-01-2022,Revenue,Other Income,Credit,Bank Transfer,Amazon,4262.92,-84422.05,Sydney
+T0098,04-08-2020,Liabilities,Accounts Payable,Debit,UPI,Apple,2233.89,-86655.94,Singapore
+T0099,04-12-2022,Assets,Equipment,Debit,Cheque,Adidas,2377.88,-89033.82,Singapore
+T0100,28-04-2023,Assets,Inventory,Debit,Credit Card,Walmart,1466.75,-90500.57,Sydney
+T0101,14-05-2021,Liabilities,Accounts Payable,Debit,Bank Transfer,Amazon,2522.1,-93022.67,Mumbai
+T0102,07-01-2021,Liabilities,Loans,Debit,Bank Transfer,Google,1767.66,-94790.33,Dubai
+T0103,07-12-2023,Assets,Equipment,Debit,Cash,Starbucks,4745.51,-99535.84,New York
+T0104,09-05-2021,Liabilities,Accounts Payable,Debit,Cheque,Tesla,3483.99,-103019.83,Singapore
+T0105,28-12-2023,Liabilities,Accounts Payable,Debit,Cash,Walmart,1541.75,-104561.58,Sydney
+T0106,17-11-2023,Expense,Utilities,Debit,Cheque,Microsoft,2418.98,-106980.56,Dubai
+T0107,05-12-2021,Liabilities,Accounts Payable,Debit,Bank Transfer,Adidas,1427.49,-108408.05,Mumbai
+T0108,17-04-2021,Revenue,Other Income,Credit,Credit Card,Microsoft,685.82,-107722.23,Dubai
+T0109,14-11-2023,Expense,Rent,Debit,Credit Card,Adidas,1454.85,-109177.08,Dubai
+T0110,10-12-2022,Assets,Cash,Debit,Credit Card,Google,1214.67,-110391.75,London
+T0111,11-09-2021,Revenue,Other Income,Credit,Cheque,Apple,1444.13,-108947.62,New York
+T0112,07-02-2023,Assets,Equipment,Debit,Credit Card,Adidas,602.68,-109550.3,New York
+T0113,21-03-2023,Assets,Inventory,Debit,UPI,Adidas,1769.46,-111319.76,New York
+T0114,01-06-2021,Liabilities,Loans,Debit,Cash,Nike,2509.56,-113829.32,Dubai
+T0115,13-07-2023,Revenue,Sales,Credit,Credit Card,Uber,4750.72,-109078.6,New York
+T0116,23-05-2021,Revenue,Other Income,Credit,UPI,Uber,3021.02,-106057.58,Dubai
+T0117,07-04-2021,Liabilities,Accounts Payable,Debit,UPI,Google,4314.82,-110372.4,Sydney
+T0118,17-09-2021,Revenue,Other Income,Credit,Cash,Tesla,3165.02,-107207.38,Mumbai
+T0119,14-09-2023,Revenue,Sales,Credit,Credit Card,Apple,2804.76,-104402.62,London
+T0120,06-01-2020,Liabilities,Accounts Payable,Debit,Cheque,Adidas,1527.17,-105929.79,London
+T0121,13-08-2021,Assets,Equipment,Debit,UPI,Walmart,3468.19,-109397.98,Mumbai
+T0122,04-07-2023,Expense,Marketing,Debit,Cash,Starbucks,1201.57,-110599.55,London
+T0123,28-06-2021,Expense,Salaries,Debit,Cash,Apple,3983.88,-114583.43,Dubai
+T0124,11-03-2023,Assets,Inventory,Debit,Cash,Adidas,3474.52,-118057.95,Singapore
+T0125,04-04-2022,Assets,Equipment,Debit,Cheque,Adidas,2245.02,-120302.97,Dubai
+T0126,22-03-2020,Liabilities,Accounts Payable,Debit,Cheque,Google,226.74,-120529.71,London
+T0127,12-10-2023,Revenue,Other Income,Credit,Bank Transfer,Uber,297.14,-120232.57,London
+T0128,21-08-2022,Liabilities,Accounts Payable,Debit,Credit Card,Uber,2235.84,-122468.41,Sydney
+T0129,05-07-2020,Liabilities,Accounts Payable,Debit,UPI,Microsoft,1673.19,-124141.6,New York
+T0130,25-11-2020,Assets,Inventory,Debit,UPI,Google,3346.66,-127488.26,Sydney
+T0131,31-01-2023,Revenue,Service Income,Credit,Cash,Microsoft,1336.75,-126151.51,New York
+T0132,07-04-2022,Revenue,Other Income,Credit,Cheque,Adidas,2124.91,-124026.6,London
+T0133,27-11-2022,Assets,Equipment,Debit,UPI,Adidas,3823.95,-127850.55,London
+T0134,30-06-2021,Expense,Utilities,Debit,UPI,Adidas,694.99,-128545.54,Singapore
+T0135,31-05-2023,Expense,Rent,Debit,Bank Transfer,Starbucks,167,-128712.54,Sydney
+T0136,09-07-2020,Expense,Salaries,Debit,UPI,Walmart,3273.78,-131986.32,London
+T0137,17-10-2022,Assets,Equipment,Debit,Bank Transfer,Nike,4190.15,-136176.47,Sydney
+T0138,14-05-2021,Liabilities,Loans,Debit,UPI,Tesla,4617.15,-140793.62,Dubai
+T0139,06-10-2020,Revenue,Service Income,Credit,UPI,Microsoft,4677.82,-136115.8,Dubai
+T0140,01-07-2021,Revenue,Service Income,Credit,Bank Transfer,Uber,2941.62,-133174.18,Singapore
+T0141,29-09-2022,Expense,Marketing,Debit,Cheque,Adidas,1791.11,-134965.29,Dubai
+T0142,17-01-2023,Liabilities,Accounts Payable,Debit,Bank Transfer,Tesla,4905.8,-139871.09,London
+T0143,17-03-2023,Liabilities,Loans,Debit,UPI,Amazon,1659.06,-141530.15,Sydney
+T0144,15-12-2023,Liabilities,Accounts Payable,Debit,Credit Card,Adidas,4827.64,-146357.79,London
+T0145,25-10-2022,Assets,Cash,Debit,UPI,Walmart,2677.16,-149034.95,Sydney
+T0146,01-02-2020,Expense,Marketing,Debit,Credit Card,Walmart,2400.5,-151435.45,Mumbai
+T0147,24-11-2021,Liabilities,Loans,Debit,Bank Transfer,Starbucks,1962.05,-153397.5,Mumbai
+T0148,07-07-2023,Liabilities,Loans,Debit,Cheque,Walmart,1250.37,-154647.87,Singapore
+T0149,11-08-2021,Expense,Salaries,Debit,UPI,Walmart,3825.81,-158473.68,Singapore
+T0150,24-07-2020,Liabilities,Loans,Debit,Bank Transfer,Amazon,325.36,-158799.04,New York
+T0151,23-08-2021,Assets,Inventory,Debit,UPI,Apple,1296.57,-160095.61,Sydney
+T0152,05-03-2023,Expense,Rent,Debit,Credit Card,Walmart,3086.51,-163182.12,Sydney
+T0153,23-06-2023,Expense,Marketing,Debit,Cheque,Apple,1237.72,-164419.84,Singapore
+T0154,04-06-2021,Liabilities,Accounts Payable,Debit,Cash,Adidas,4515.93,-168935.77,Singapore
+T0155,24-01-2023,Expense,Salaries,Debit,UPI,Microsoft,4939.49,-173875.26,Mumbai
+T0156,01-08-2023,Liabilities,Accounts Payable,Debit,UPI,Google,1076.16,-174951.42,Sydney
+T0157,16-09-2022,Revenue,Sales,Credit,UPI,Uber,1858.9,-173092.52,Mumbai
+T0158,03-12-2023,Assets,Cash,Debit,UPI,Google,139.68,-173232.2,Singapore
+T0159,10-04-2020,Liabilities,Accounts Payable,Debit,Credit Card,Uber,4029.47,-177261.67,London
+T0160,27-07-2023,Expense,Miscellaneous,Debit,Bank Transfer,Apple,3178.42,-180440.09,Singapore
+T0161,16-08-2023,Revenue,Service Income,Credit,UPI,Amazon,2939.91,-177500.18,Singapore
+T0162,26-09-2020,Revenue,Service Income,Credit,Bank Transfer,Nike,960.64,-176539.54,London
+T0163,09-01-2023,Assets,Equipment,Debit,Cheque,Google,4169.32,-180708.86,Mumbai
+T0164,13-09-2022,Assets,Equipment,Debit,Bank Transfer,Walmart,2394.82,-183103.68,New York
+T0165,15-10-2020,Expense,Marketing,Debit,Cheque,Microsoft,542.48,-183646.16,Sydney
+T0166,29-01-2020,Assets,Equipment,Debit,Cash,Adidas,1906.07,-185552.23,Singapore
+T0167,08-10-2023,Assets,Equipment,Debit,UPI,Microsoft,630.9,-186183.13,London
+T0168,23-08-2022,Revenue,Other Income,Credit,Cheque,Microsoft,4584.75,-181598.38,London
+T0169,19-08-2023,Revenue,Other Income,Credit,UPI,Google,3281.27,-178317.11,New York
+T0170,13-10-2020,Revenue,Sales,Credit,Bank Transfer,Adidas,668.99,-177648.12,London
+T0171,05-01-2023,Expense,Marketing,Debit,UPI,Microsoft,3385.38,-181033.5,Singapore
+T0172,27-11-2023,Liabilities,Loans,Debit,UPI,Walmart,4185.1,-185218.6,Dubai
+T0173,15-04-2022,Assets,Cash,Debit,Bank Transfer,Tesla,2272.58,-187491.18,London
+T0174,12-01-2022,Revenue,Other Income,Credit,Bank Transfer,Starbucks,4518.31,-182972.87,Singapore
+T0175,04-01-2022,Revenue,Service Income,Credit,Bank Transfer,Tesla,4844.21,-178128.66,Sydney
+T0176,06-07-2020,Expense,Miscellaneous,Debit,Cash,Amazon,3955.29,-182083.95,London
+T0177,14-09-2020,Expense,Salaries,Debit,Cheque,Tesla,2973.28,-185057.23,London
+T0178,03-11-2021,Expense,Miscellaneous,Debit,Cash,Google,4306.19,-189363.42,London
+T0179,23-09-2020,Assets,Cash,Debit,Cash,Amazon,745.84,-190109.26,Mumbai
+T0180,02-05-2021,Assets,Cash,Debit,Credit Card,Google,356.76,-190466.02,Singapore
+T0181,12-05-2022,Revenue,Other Income,Credit,Cash,Adidas,2296.55,-188169.47,Mumbai
+T0182,17-11-2022,Revenue,Service Income,Credit,Cheque,Tesla,4732.54,-183436.93,New York
+T0183,11-09-2023,Assets,Inventory,Debit,Cash,Amazon,4993.08,-188430.01,Sydney
+T0184,23-05-2022,Revenue,Service Income,Credit,UPI,Walmart,4506.41,-183923.6,Mumbai
+T0185,30-05-2023,Expense,Salaries,Debit,Credit Card,Google,3159.16,-187082.76,Dubai
+T0186,28-01-2023,Assets,Inventory,Debit,Cheque,Starbucks,1545,-188627.76,Dubai
+T0187,24-05-2023,Liabilities,Loans,Debit,Cash,Starbucks,3632.12,-192259.88,London
+T0188,30-05-2022,Liabilities,Loans,Debit,UPI,Microsoft,4154.35,-196414.23,Sydney
+T0189,01-05-2022,Revenue,Service Income,Credit,UPI,Microsoft,3359.03,-193055.2,Mumbai
+T0190,08-11-2020,Liabilities,Loans,Debit,Cash,Walmart,556.83,-193612.03,New York
+T0191,02-02-2022,Expense,Miscellaneous,Debit,Cash,Uber,4787.46,-198399.49,Dubai
+T0192,06-11-2021,Revenue,Service Income,Credit,Bank Transfer,Nike,4353.65,-194045.84,Singapore
+T0193,15-04-2020,Assets,Equipment,Debit,Bank Transfer,Microsoft,607.64,-194653.48,Dubai
+T0194,11-03-2021,Expense,Marketing,Debit,Credit Card,Walmart,1815.56,-196469.04,Dubai
+T0195,22-01-2022,Revenue,Service Income,Credit,Cheque,Tesla,4055.38,-192413.66,Dubai
+T0196,27-06-2023,Revenue,Other Income,Credit,Bank Transfer,Amazon,984.04,-191429.62,Singapore
+T0197,24-09-2021,Assets,Inventory,Debit,Cash,Apple,4362.33,-195791.95,Dubai
+T0198,08-09-2023,Liabilities,Loans,Debit,Credit Card,Amazon,549.61,-196341.56,Dubai
+T0199,16-03-2021,Liabilities,Accounts Payable,Debit,UPI,Microsoft,871.31,-197212.87,Mumbai
+T0200,26-10-2021,Revenue,Sales,Credit,Credit Card,Apple,3796.74,-193416.13,New York
+T0201,12-10-2023,Revenue,Service Income,Credit,UPI,Nike,2479.74,-190936.39,Sydney
+T0202,28-04-2022,Assets,Cash,Debit,Cheque,Walmart,1791.35,-192727.74,New York
+T0203,03-08-2021,Liabilities,Accounts Payable,Debit,Cash,Tesla,2036.79,-194764.53,Dubai
+T0204,22-04-2020,Revenue,Sales,Credit,Bank Transfer,Tesla,3860.01,-190904.52,Mumbai
+T0205,15-08-2021,Assets,Cash,Debit,Cash,Adidas,3760.37,-194664.89,London
+T0206,21-09-2020,Liabilities,Loans,Debit,Cheque,Starbucks,4183.44,-198848.33,Mumbai
+T0207,27-05-2020,Liabilities,Loans,Debit,UPI,Amazon,2352.8,-201201.13,New York
+T0208,03-10-2021,Liabilities,Accounts Payable,Debit,UPI,Google,664.35,-201865.48,New York
+T0209,27-10-2021,Expense,Miscellaneous,Debit,UPI,Microsoft,531.84,-202397.32,New York
+T0210,13-05-2021,Liabilities,Accounts Payable,Debit,Cheque,Walmart,2039.26,-204436.58,Mumbai
+T0211,26-11-2021,Expense,Utilities,Debit,Credit Card,Walmart,2601.37,-207037.95,New York
+T0212,22-12-2022,Expense,Utilities,Debit,Bank Transfer,Apple,1257.72,-208295.67,London
+T0213,08-06-2021,Expense,Rent,Debit,Cheque,Apple,3825.05,-212120.72,Singapore
+T0214,03-06-2020,Expense,Marketing,Debit,UPI,Uber,3823.4,-215944.12,Sydney
+T0215,26-10-2023,Assets,Equipment,Debit,Bank Transfer,Apple,2254.84,-218198.96,Sydney
+T0216,24-06-2022,Assets,Inventory,Debit,Cheque,Amazon,1824.52,-220023.48,New York
+T0217,27-09-2021,Liabilities,Accounts Payable,Debit,Cash,Amazon,1906.81,-221930.29,Mumbai
+T0218,06-06-2020,Revenue,Other Income,Credit,Cheque,Starbucks,1983.96,-219946.33,Dubai
+T0219,09-02-2023,Revenue,Service Income,Credit,Cheque,Tesla,1675.48,-218270.85,Sydney
+T0220,23-10-2022,Expense,Salaries,Debit,UPI,Walmart,4073.74,-222344.59,Mumbai
+T0221,21-06-2020,Expense,Salaries,Debit,Credit Card,Adidas,4955.83,-227300.42,Dubai
+T0222,06-12-2022,Expense,Utilities,Debit,Bank Transfer,Google,1998.34,-229298.76,Mumbai
+T0223,22-10-2023,Revenue,Other Income,Credit,Bank Transfer,Walmart,1715.48,-227583.28,Dubai
+T0224,21-10-2023,Liabilities,Accounts Payable,Debit,Bank Transfer,Uber,4379.07,-231962.35,Mumbai
+T0225,15-06-2020,Expense,Utilities,Debit,Bank Transfer,Nike,731.86,-232694.21,Singapore
+T0226,22-06-2020,Assets,Equipment,Debit,UPI,Microsoft,4084.61,-236778.82,Singapore
+T0227,10-12-2023,Revenue,Other Income,Credit,UPI,Starbucks,1872.96,-234905.86,Mumbai
+T0228,24-09-2021,Expense,Rent,Debit,Bank Transfer,Adidas,1040.83,-235946.69,London
+T0229,13-11-2020,Revenue,Service Income,Credit,Cash,Starbucks,3877.29,-232069.4,Singapore
+T0230,14-12-2022,Revenue,Other Income,Credit,Bank Transfer,Uber,742.14,-231327.26,Sydney
+T0231,11-11-2020,Expense,Rent,Debit,Cheque,Apple,3633.8,-234961.06,New York
+T0232,21-04-2022,Assets,Equipment,Debit,Credit Card,Adidas,3091.92,-238052.98,Singapore
+T0233,08-07-2022,Expense,Miscellaneous,Debit,Credit Card,Google,4831.42,-242884.4,Sydney
+T0234,01-02-2021,Assets,Equipment,Debit,Cheque,Adidas,2362.23,-245246.63,Mumbai
+T0235,21-02-2022,Liabilities,Loans,Debit,Credit Card,Uber,778.15,-246024.78,Mumbai
+T0236,16-04-2020,Liabilities,Accounts Payable,Debit,Cheque,Walmart,3585.86,-249610.64,Dubai
+T0237,12-09-2020,Assets,Cash,Debit,Credit Card,Google,2301.66,-251912.3,Dubai
+T0238,28-10-2020,Liabilities,Loans,Debit,Credit Card,Adidas,4434.69,-256346.99,New York
+T0239,29-04-2022,Revenue,Service Income,Credit,Cheque,Microsoft,1255.31,-255091.68,New York
+T0240,06-02-2022,Expense,Salaries,Debit,Bank Transfer,Walmart,4211.96,-259303.64,Singapore
+T0241,17-11-2021,Expense,Rent,Debit,Cash,Google,4595.24,-263898.88,Sydney
+T0242,26-11-2023,Expense,Marketing,Debit,UPI,Uber,125.73,-264024.61,New York
+T0243,08-02-2020,Assets,Cash,Debit,Credit Card,Starbucks,4707.11,-268731.72,Dubai
+T0244,16-12-2022,Liabilities,Loans,Debit,Bank Transfer,Tesla,1575.64,-270307.36,New York
+T0245,03-05-2021,Liabilities,Accounts Payable,Debit,Cash,Walmart,4199.77,-274507.13,Sydney
+T0246,07-05-2023,Revenue,Other Income,Credit,Cheque,Uber,1285.5,-273221.63,London
+T0247,19-08-2021,Liabilities,Loans,Debit,Cheque,Microsoft,1278.76,-274500.39,Sydney
+T0248,18-01-2021,Revenue,Other Income,Credit,Bank Transfer,Walmart,4771.68,-269728.71,Dubai
+T0249,05-11-2022,Revenue,Service Income,Credit,UPI,Amazon,3214.79,-266513.92,Mumbai
+T0250,03-06-2021,Revenue,Service Income,Credit,Cash,Microsoft,1281.52,-265232.4,Singapore
+T0251,10-07-2023,Revenue,Other Income,Credit,Bank Transfer,Apple,317.24,-264915.16,Dubai
+T0252,24-11-2021,Expense,Marketing,Debit,UPI,Apple,4076.34,-268991.5,New York
+T0253,26-07-2022,Revenue,Service Income,Credit,Credit Card,Amazon,3976.44,-265015.06,New York
+T0254,08-10-2021,Assets,Equipment,Debit,UPI,Starbucks,2419.66,-267434.72,New York
+T0255,17-08-2023,Expense,Utilities,Debit,Bank Transfer,Amazon,4342.41,-271777.13,Mumbai
+T0256,13-07-2021,Revenue,Service Income,Credit,UPI,Nike,3742.21,-268034.92,Sydney
+T0257,25-11-2021,Expense,Marketing,Debit,UPI,Microsoft,4629.12,-272664.04,Dubai
+T0258,30-06-2021,Revenue,Other Income,Credit,UPI,Walmart,2209.98,-270454.06,London
+T0259,22-01-2023,Assets,Inventory,Debit,Cash,Walmart,1706.81,-272160.87,Mumbai
+T0260,19-09-2021,Liabilities,Accounts Payable,Debit,Credit Card,Adidas,1822.58,-273983.45,New York
+T0261,23-12-2021,Liabilities,Accounts Payable,Debit,Cash,Walmart,3388.8,-277372.25,Sydney
+T0262,14-01-2022,Expense,Salaries,Debit,Credit Card,Uber,3422.64,-280794.89,Sydney
+T0263,12-03-2020,Expense,Salaries,Debit,Credit Card,Microsoft,1874.54,-282669.43,Dubai
+T0264,07-03-2020,Expense,Marketing,Debit,Bank Transfer,Microsoft,2275.3,-284944.73,New York
+T0265,21-03-2023,Expense,Miscellaneous,Debit,Bank Transfer,Nike,1640.49,-286585.22,Mumbai
+T0266,26-05-2021,Revenue,Sales,Credit,Credit Card,Adidas,2636.95,-283948.27,Dubai
+T0267,29-08-2020,Assets,Inventory,Debit,UPI,Tesla,4982.19,-288930.46,Mumbai
+T0268,22-11-2023,Liabilities,Loans,Debit,Cash,Apple,4278.85,-293209.31,Sydney
+T0269,19-12-2020,Liabilities,Loans,Debit,Bank Transfer,Microsoft,3576.75,-296786.06,Dubai
+T0270,15-01-2023,Assets,Inventory,Debit,Credit Card,Apple,3989.11,-300775.17,Dubai
+T0271,04-04-2021,Revenue,Sales,Credit,Credit Card,Tesla,3972.83,-296802.34,New York
+T0272,09-01-2022,Assets,Inventory,Debit,Cheque,Apple,3098.55,-299900.89,New York
+T0273,14-05-2020,Assets,Inventory,Debit,UPI,Starbucks,2112.9,-302013.79,Sydney
+T0274,23-03-2023,Revenue,Sales,Credit,Bank Transfer,Walmart,2304.88,-299708.91,Singapore
+T0275,25-11-2022,Assets,Cash,Debit,Cheque,Uber,991.62,-300700.53,London
+T0276,05-06-2022,Revenue,Sales,Credit,Cheque,Apple,1590.21,-299110.32,London
+T0277,22-10-2021,Expense,Utilities,Debit,Cheque,Google,4245.08,-303355.4,Mumbai
+T0278,06-02-2021,Assets,Cash,Debit,Bank Transfer,Uber,2714.04,-306069.44,Dubai
+T0279,05-08-2023,Expense,Miscellaneous,Debit,Cheque,Apple,938.88,-307008.32,Dubai
+T0280,24-05-2023,Assets,Equipment,Debit,Cash,Amazon,497.99,-307506.31,Singapore
+T0281,27-03-2023,Assets,Equipment,Debit,Credit Card,Uber,2141.28,-309647.59,Singapore
+T0282,03-03-2020,Liabilities,Accounts Payable,Debit,Bank Transfer,Adidas,1299.9,-310947.49,Singapore
+T0283,11-04-2022,Assets,Inventory,Debit,Cash,Amazon,874.59,-311822.08,Sydney
+T0284,18-09-2022,Liabilities,Loans,Debit,Bank Transfer,Uber,803.98,-312626.06,Singapore
+T0285,15-10-2021,Assets,Inventory,Debit,Credit Card,Microsoft,2623.4,-315249.46,New York
+T0286,15-10-2021,Expense,Marketing,Debit,Cash,Google,2303.02,-317552.48,London
+T0287,17-07-2020,Revenue,Service Income,Credit,UPI,Uber,2148.86,-315403.62,London
+T0288,01-11-2021,Assets,Cash,Debit,Credit Card,Adidas,4980.25,-320383.87,Sydney
+T0289,18-10-2022,Assets,Inventory,Debit,Cash,Walmart,4731.64,-325115.51,Dubai
+T0290,25-07-2022,Expense,Rent,Debit,Cheque,Microsoft,338.42,-325453.93,Mumbai
+T0291,10-10-2022,Liabilities,Accounts Payable,Debit,Cheque,Amazon,4251.14,-329705.07,Sydney
+T0292,01-10-2020,Assets,Equipment,Debit,Bank Transfer,Nike,1893.09,-331598.16,Sydney
+T0293,14-04-2020,Expense,Utilities,Debit,Cheque,Google,460.31,-332058.47,Dubai
+T0294,11-07-2022,Assets,Equipment,Debit,Cheque,Walmart,730.45,-332788.92,New York
+T0295,17-03-2022,Assets,Inventory,Debit,Cheque,Microsoft,3799.33,-336588.25,London
+T0296,18-05-2023,Liabilities,Loans,Debit,Cash,Amazon,771.48,-337359.73,Mumbai
+T0297,28-08-2022,Liabilities,Loans,Debit,Cheque,Starbucks,784.93,-338144.66,Dubai
+T0298,14-10-2021,Expense,Marketing,Debit,Cheque,Google,3009.25,-341153.91,Dubai
+T0299,09-11-2022,Liabilities,Accounts Payable,Debit,UPI,Amazon,1904.95,-343058.86,Singapore
+T0300,12-08-2020,Liabilities,Accounts Payable,Debit,Cash,Uber,2425.49,-345484.35,Singapore
+T0301,30-03-2023,Expense,Salaries,Debit,Cheque,Adidas,935.51,-346419.86,Singapore
+T0302,23-06-2023,Liabilities,Loans,Debit,Credit Card,Amazon,2905.59,-349325.45,Singapore
+T0303,13-08-2020,Expense,Salaries,Debit,UPI,Microsoft,2152.02,-351477.47,Sydney
+T0304,15-11-2023,Expense,Marketing,Debit,Cheque,Uber,4610.55,-356088.02,Singapore
+T0305,07-05-2020,Expense,Miscellaneous,Debit,Credit Card,Starbucks,1692.74,-357780.76,Singapore
+T0306,06-09-2022,Liabilities,Accounts Payable,Debit,Credit Card,Adidas,4569.41,-362350.17,Mumbai
+T0307,23-01-2023,Assets,Equipment,Debit,Bank Transfer,Uber,2472.48,-364822.65,London
+T0308,25-07-2021,Assets,Cash,Debit,Bank Transfer,Google,3554.01,-368376.66,Singapore
+T0309,14-12-2023,Liabilities,Accounts Payable,Debit,UPI,Microsoft,2846.39,-371223.05,Singapore
+T0310,14-07-2021,Assets,Cash,Debit,Cheque,Starbucks,1960.5,-373183.55,Sydney
+T0311,07-12-2021,Expense,Utilities,Debit,Cash,Google,4781.04,-377964.59,New York
+T0312,10-12-2021,Liabilities,Accounts Payable,Debit,UPI,Tesla,1090.13,-379054.72,Dubai
+T0313,09-07-2021,Assets,Cash,Debit,Cash,Uber,3730.37,-382785.09,London
+T0314,11-05-2021,Revenue,Other Income,Credit,Cheque,Tesla,3225.93,-379559.16,New York
+T0315,24-07-2020,Liabilities,Accounts Payable,Debit,UPI,Walmart,3437.84,-382997,London
+T0316,11-01-2020,Expense,Marketing,Debit,UPI,Adidas,3287.64,-386284.64,Mumbai
+T0317,19-10-2021,Assets,Equipment,Debit,Cash,Walmart,3296.26,-389580.9,London
+T0318,31-12-2022,Revenue,Sales,Credit,UPI,Apple,4676.22,-384904.68,New York
+T0319,24-03-2022,Liabilities,Loans,Debit,Bank Transfer,Amazon,145.41,-385050.09,Dubai
+T0320,19-05-2023,Revenue,Service Income,Credit,Bank Transfer,Adidas,4946.59,-380103.5,Dubai
+T0321,09-12-2022,Liabilities,Loans,Debit,Cheque,Adidas,1436.9,-381540.4,New York
+T0322,08-11-2021,Expense,Marketing,Debit,Bank Transfer,Apple,169.01,-381709.41,Mumbai
+T0323,27-08-2021,Expense,Rent,Debit,Cheque,Nike,4152.25,-385861.66,Dubai
+T0324,02-11-2021,Revenue,Service Income,Credit,Cash,Apple,4910.26,-380951.4,Sydney
+T0325,24-10-2021,Expense,Salaries,Debit,Bank Transfer,Nike,1254.05,-382205.45,Mumbai
+T0326,06-11-2021,Assets,Equipment,Debit,Cheque,Amazon,1381.61,-383587.06,Mumbai
+T0327,19-11-2023,Expense,Salaries,Debit,Cash,Adidas,1603.35,-385190.41,Sydney
+T0328,06-11-2023,Assets,Equipment,Debit,Cash,Google,1900.97,-387091.38,London
+T0329,24-03-2021,Expense,Marketing,Debit,Credit Card,Adidas,3763.9,-390855.28,Dubai
+T0330,04-02-2022,Liabilities,Accounts Payable,Debit,Cheque,Tesla,3833.11,-394688.39,Singapore
+T0331,05-05-2023,Revenue,Other Income,Credit,UPI,Starbucks,3548.45,-391139.94,New York
+T0332,01-03-2023,Revenue,Sales,Credit,Cheque,Starbucks,1090.57,-390049.37,Dubai
+T0333,02-11-2020,Expense,Utilities,Debit,Cheque,Adidas,669.58,-390718.95,London
+T0334,09-04-2023,Liabilities,Loans,Debit,Cheque,Adidas,4062.59,-394781.54,Sydney
+T0335,27-09-2020,Liabilities,Accounts Payable,Debit,Cheque,Amazon,2838.11,-397619.65,Singapore
+T0336,23-09-2021,Revenue,Service Income,Credit,Bank Transfer,Amazon,3754.44,-393865.21,Dubai
+T0337,29-05-2020,Revenue,Service Income,Credit,Bank Transfer,Walmart,2751.7,-391113.51,New York
+T0338,21-05-2020,Liabilities,Loans,Debit,Bank Transfer,Nike,981.91,-392095.42,London
+T0339,06-08-2023,Liabilities,Accounts Payable,Debit,UPI,Adidas,4361.14,-396456.56,Sydney
+T0340,08-02-2022,Revenue,Other Income,Credit,Cheque,Apple,3302.32,-393154.24,Mumbai
+T0341,30-08-2020,Expense,Miscellaneous,Debit,UPI,Starbucks,724,-393878.24,London
+T0342,08-01-2020,Revenue,Service Income,Credit,UPI,Starbucks,2178.23,-391700.01,Sydney
+T0343,15-04-2021,Expense,Marketing,Debit,Bank Transfer,Apple,1450.68,-393150.69,Singapore
+T0344,19-08-2020,Revenue,Other Income,Credit,UPI,Uber,3853.66,-389297.03,New York
+T0345,07-05-2021,Expense,Salaries,Debit,Cash,Uber,264.52,-389561.55,Dubai
+T0346,08-10-2023,Revenue,Sales,Credit,Cash,Nike,2250.92,-387310.63,Dubai
+T0347,20-03-2021,Revenue,Sales,Credit,Cheque,Google,1247.39,-386063.24,Singapore
+T0348,25-03-2023,Assets,Equipment,Debit,Cheque,Microsoft,1260.83,-387324.07,London
+T0349,14-09-2023,Expense,Marketing,Debit,Bank Transfer,Google,398.69,-387722.76,Dubai
+T0350,24-12-2020,Liabilities,Accounts Payable,Debit,Cash,Microsoft,4713.77,-392436.53,Singapore
+T0351,19-02-2022,Assets,Equipment,Debit,UPI,Nike,831.17,-393267.7,Sydney
+T0352,11-01-2021,Liabilities,Loans,Debit,Credit Card,Google,4301.95,-397569.65,London
+T0353,06-08-2022,Revenue,Other Income,Credit,UPI,Nike,2830.71,-394738.94,London
+T0354,06-03-2022,Expense,Utilities,Debit,Credit Card,Microsoft,3268.86,-398007.8,Sydney
+T0355,29-01-2022,Revenue,Other Income,Credit,Credit Card,Amazon,1415.46,-396592.34,Singapore
+T0356,23-05-2023,Revenue,Sales,Credit,Credit Card,Uber,3649.1,-392943.24,Dubai
+T0357,20-03-2021,Liabilities,Loans,Debit,Bank Transfer,Google,4789.4,-397732.64,New York
+T0358,09-03-2021,Expense,Salaries,Debit,UPI,Tesla,3508.57,-401241.21,Singapore
+T0359,22-02-2021,Liabilities,Loans,Debit,Cheque,Microsoft,3900.02,-405141.23,Sydney
+T0360,12-08-2022,Assets,Inventory,Debit,Bank Transfer,Microsoft,2612.8,-407754.03,Sydney
+T0361,12-08-2022,Revenue,Other Income,Credit,UPI,Microsoft,4580.22,-403173.81,Mumbai
+T0362,02-10-2021,Liabilities,Loans,Debit,Cheque,Tesla,3732.14,-406905.95,New York
+T0363,18-06-2021,Liabilities,Accounts Payable,Debit,Credit Card,Tesla,1716.34,-408622.29,Sydney
+T0364,12-03-2023,Expense,Marketing,Debit,Cheque,Microsoft,1360.9,-409983.19,Sydney
+T0365,07-08-2023,Liabilities,Accounts Payable,Debit,Credit Card,Microsoft,929.4,-410912.59,Singapore
+T0366,24-01-2023,Liabilities,Loans,Debit,Cheque,Amazon,2667.33,-413579.92,New York
+T0367,30-09-2023,Revenue,Sales,Credit,UPI,Apple,4228.47,-409351.45,London
+T0368,19-05-2020,Expense,Salaries,Debit,Credit Card,Starbucks,2334.45,-411685.9,New York
+T0369,19-06-2023,Liabilities,Accounts Payable,Debit,Cash,Amazon,2707.84,-414393.74,Sydney
+T0370,25-01-2020,Revenue,Other Income,Credit,Bank Transfer,Starbucks,4889.65,-409504.09,New York
+T0371,25-10-2022,Liabilities,Loans,Debit,Cash,Walmart,2669.49,-412173.58,London
+T0372,28-01-2021,Assets,Inventory,Debit,Bank Transfer,Nike,487.19,-412660.77,Sydney
+T0373,29-07-2022,Expense,Rent,Debit,Bank Transfer,Walmart,3303.31,-415964.08,Singapore
+T0374,05-03-2020,Revenue,Service Income,Credit,UPI,Nike,2808.24,-413155.84,New York
+T0375,28-07-2023,Revenue,Other Income,Credit,Credit Card,Walmart,2549.31,-410606.53,Sydney
+T0376,13-08-2023,Assets,Equipment,Debit,Cash,Starbucks,4603.85,-415210.38,London
+T0377,08-03-2021,Liabilities,Accounts Payable,Debit,Cash,Walmart,3453.7,-418664.08,Mumbai
+T0378,17-01-2023,Revenue,Sales,Credit,Bank Transfer,Amazon,4811.2,-413852.88,Dubai
+T0379,22-10-2020,Liabilities,Loans,Debit,Bank Transfer,Apple,2863.4,-416716.28,Dubai
+T0380,07-03-2022,Assets,Inventory,Debit,Credit Card,Walmart,2553.88,-419270.16,Mumbai
+T0381,19-04-2020,Revenue,Service Income,Credit,Credit Card,Walmart,1768.9,-417501.26,Dubai
+T0382,04-05-2023,Liabilities,Accounts Payable,Debit,Cash,Google,3939.39,-421440.65,Sydney
+T0383,01-10-2022,Expense,Utilities,Debit,Cheque,Nike,2216.05,-423656.7,Singapore
+T0384,14-04-2023,Liabilities,Loans,Debit,Cheque,Google,4010.47,-427667.17,Singapore
+T0385,30-05-2020,Revenue,Service Income,Credit,Credit Card,Nike,3587.22,-424079.95,Singapore
+T0386,11-11-2020,Liabilities,Accounts Payable,Debit,Bank Transfer,Walmart,548.45,-424628.4,Mumbai
+T0387,29-06-2022,Assets,Inventory,Debit,Cash,Apple,527.76,-425156.16,Sydney
+T0388,08-07-2022,Liabilities,Loans,Debit,Cash,Walmart,1834.18,-426990.34,New York
+T0389,07-05-2023,Assets,Inventory,Debit,Cash,Google,2127.67,-429118.01,New York
+T0390,19-02-2023,Expense,Miscellaneous,Debit,Cheque,Apple,3458.05,-432576.06,London
+T0391,11-10-2020,Assets,Inventory,Debit,Bank Transfer,Adidas,815.08,-433391.14,London
+T0392,09-06-2022,Assets,Inventory,Debit,Bank Transfer,Adidas,3935.07,-437326.21,Mumbai
+T0393,30-05-2021,Expense,Marketing,Debit,Cheque,Uber,1058.19,-438384.4,New York
+T0394,04-10-2020,Assets,Cash,Debit,UPI,Microsoft,4223.91,-442608.31,Sydney
+T0395,05-11-2021,Liabilities,Accounts Payable,Debit,UPI,Uber,767.01,-443375.32,Mumbai
+T0396,20-05-2023,Expense,Marketing,Debit,Bank Transfer,Apple,4826.42,-448201.74,Mumbai
+T0397,19-08-2021,Liabilities,Loans,Debit,Bank Transfer,Nike,1473.47,-449675.21,Sydney
+T0398,17-01-2022,Revenue,Other Income,Credit,Credit Card,Uber,4986.6,-444688.61,London
+T0399,28-10-2023,Revenue,Other Income,Credit,UPI,Tesla,2248.43,-442440.18,Mumbai
+T0400,19-11-2023,Revenue,Service Income,Credit,UPI,Apple,3203.35,-439236.83,London
+T0401,01-06-2021,Expense,Marketing,Debit,UPI,Walmart,2300.43,-441537.26,Dubai
+T0402,08-09-2022,Liabilities,Accounts Payable,Debit,Cheque,Amazon,3974.53,-445511.79,Mumbai
+T0403,07-12-2023,Revenue,Sales,Credit,Credit Card,Microsoft,915.06,-444596.73,Dubai
+T0404,31-03-2020,Liabilities,Accounts Payable,Debit,UPI,Walmart,151.68,-444748.41,Mumbai
+T0405,30-03-2021,Expense,Marketing,Debit,Bank Transfer,Nike,2369.01,-447117.42,Singapore
+T0406,20-04-2023,Expense,Utilities,Debit,Cash,Adidas,612.29,-447729.71,Sydney
+T0407,24-06-2020,Revenue,Other Income,Credit,Credit Card,Microsoft,1628.26,-446101.45,Sydney
+T0408,27-02-2021,Liabilities,Accounts Payable,Debit,UPI,Walmart,2247.01,-448348.46,Singapore
+T0409,15-07-2022,Assets,Cash,Debit,Bank Transfer,Amazon,4069.91,-452418.37,New York
+T0410,16-02-2020,Assets,Equipment,Debit,Cash,Apple,4656.62,-457074.99,Singapore
+T0411,14-05-2021,Expense,Miscellaneous,Debit,Credit Card,Microsoft,2843.26,-459918.25,Sydney
+T0412,19-04-2021,Liabilities,Loans,Debit,Credit Card,Nike,2038.35,-461956.6,Singapore
+T0413,11-06-2023,Expense,Marketing,Debit,Cheque,Nike,2005.3,-463961.9,Singapore
+T0414,15-03-2021,Expense,Utilities,Debit,Cash,Uber,598.59,-464560.49,Dubai
+T0415,17-01-2021,Assets,Inventory,Debit,Credit Card,Adidas,658.38,-465218.87,Singapore
+T0416,29-09-2022,Assets,Equipment,Debit,UPI,Uber,2023.47,-467242.34,New York
+T0417,13-12-2021,Assets,Inventory,Debit,Cheque,Apple,4087.32,-471329.66,Singapore
+T0418,01-09-2021,Revenue,Other Income,Credit,Credit Card,Microsoft,677.52,-470652.14,Mumbai
+T0419,27-08-2020,Expense,Utilities,Debit,Credit Card,Starbucks,2003.47,-472655.61,Dubai
+T0420,09-10-2020,Liabilities,Accounts Payable,Debit,Credit Card,Adidas,3213.96,-475869.57,Singapore
+T0421,14-08-2023,Expense,Miscellaneous,Debit,Credit Card,Adidas,1515.29,-477384.86,London
+T0422,06-10-2021,Liabilities,Loans,Debit,Bank Transfer,Amazon,2474.58,-479859.44,London
+T0423,25-02-2022,Liabilities,Accounts Payable,Debit,UPI,Nike,3579.7,-483439.14,Sydney
+T0424,27-09-2022,Expense,Salaries,Debit,Cheque,Amazon,3999.82,-487438.96,London
+T0425,21-08-2021,Revenue,Service Income,Credit,Credit Card,Starbucks,1514.48,-485924.48,Sydney
+T0426,04-03-2023,Liabilities,Loans,Debit,Cheque,Walmart,1412.66,-487337.14,Dubai
+T0427,21-01-2022,Revenue,Other Income,Credit,UPI,Starbucks,1170.86,-486166.28,Sydney
+T0428,28-07-2020,Expense,Utilities,Debit,Cash,Adidas,1387.79,-487554.07,New York
+T0429,18-06-2022,Revenue,Sales,Credit,Credit Card,Uber,3476.75,-484077.32,Singapore
+T0430,03-06-2023,Liabilities,Loans,Debit,Cheque,Apple,3945.76,-488023.08,London
+T0431,01-05-2020,Assets,Equipment,Debit,Bank Transfer,Uber,2739.97,-490763.05,Mumbai
+T0432,12-12-2023,Assets,Inventory,Debit,Cheque,Google,4766.75,-495529.8,Dubai
+T0433,23-10-2023,Revenue,Sales,Credit,UPI,Amazon,4963.18,-490566.62,Singapore
+T0434,16-09-2020,Expense,Rent,Debit,Credit Card,Microsoft,4159.56,-494726.18,Singapore
+T0435,15-03-2022,Liabilities,Loans,Debit,Cheque,Google,3176.28,-497902.46,Sydney
+T0436,14-07-2022,Revenue,Other Income,Credit,Cash,Nike,2626.51,-495275.95,Mumbai
+T0437,23-11-2023,Assets,Inventory,Debit,UPI,Microsoft,2951.58,-498227.53,Singapore
+T0438,09-07-2020,Liabilities,Accounts Payable,Debit,Cash,Starbucks,2048.81,-500276.34,Sydney
+T0439,09-03-2021,Liabilities,Accounts Payable,Debit,Bank Transfer,Google,1755,-502031.34,Dubai
+T0440,24-09-2020,Liabilities,Accounts Payable,Debit,Cash,Amazon,587.92,-502619.26,Sydney
+T0441,03-02-2020,Revenue,Sales,Credit,UPI,Adidas,103.31,-502515.95,Sydney
+T0442,18-02-2021,Expense,Utilities,Debit,Credit Card,Google,557.37,-503073.32,Mumbai
+T0443,27-05-2021,Revenue,Service Income,Credit,Credit Card,Amazon,2042.07,-501031.25,Mumbai
+T0444,03-12-2023,Expense,Marketing,Debit,Cash,Walmart,105.32,-501136.57,Sydney
+T0445,08-06-2020,Expense,Miscellaneous,Debit,Credit Card,Starbucks,3431.92,-504568.49,New York
+T0446,17-01-2020,Assets,Cash,Debit,UPI,Apple,2440.73,-507009.22,London
+T0447,23-02-2022,Revenue,Other Income,Credit,Cash,Walmart,1635.42,-505373.8,Mumbai
+T0448,07-10-2020,Liabilities,Loans,Debit,Credit Card,Walmart,2699.49,-508073.29,New York
+T0449,03-06-2023,Expense,Marketing,Debit,Bank Transfer,Tesla,3177.59,-511250.88,London
+T0450,23-04-2022,Liabilities,Loans,Debit,Cash,Walmart,786.06,-512036.94,New York
+T0451,22-04-2023,Liabilities,Accounts Payable,Debit,UPI,Microsoft,3976.28,-516013.22,London
+T0452,21-07-2021,Revenue,Sales,Credit,Cheque,Uber,3040.04,-512973.18,Dubai
+T0453,06-08-2021,Revenue,Other Income,Credit,Bank Transfer,Tesla,2636.97,-510336.21,Dubai
+T0454,21-01-2021,Liabilities,Accounts Payable,Debit,Cash,Tesla,2524.95,-512861.16,New York
+T0455,08-05-2021,Liabilities,Loans,Debit,Cheque,Amazon,4935.72,-517796.88,Mumbai
+T0456,27-09-2020,Liabilities,Accounts Payable,Debit,Bank Transfer,Starbucks,3446.42,-521243.3,Sydney
+T0457,29-05-2020,Revenue,Other Income,Credit,Cash,Amazon,1384.71,-519858.59,New York
+T0458,03-05-2020,Liabilities,Accounts Payable,Debit,Cheque,Nike,2175.52,-522034.11,Sydney
+T0459,17-06-2020,Expense,Utilities,Debit,Cash,Google,487.21,-522521.32,London
+T0460,14-11-2020,Assets,Inventory,Debit,Cheque,Walmart,1619.83,-524141.15,Sydney
+T0461,03-05-2021,Revenue,Sales,Credit,Cash,Nike,668.33,-523472.82,Dubai
+T0462,31-05-2023,Revenue,Service Income,Credit,Credit Card,Walmart,162.06,-523310.76,London
+T0463,07-12-2023,Revenue,Sales,Credit,UPI,Microsoft,2662.73,-520648.03,Singapore
+T0464,14-06-2021,Expense,Utilities,Debit,Credit Card,Google,3691.39,-524339.42,New York
+T0465,01-03-2020,Assets,Inventory,Debit,Bank Transfer,Starbucks,412.97,-524752.39,Singapore
+T0466,26-03-2023,Revenue,Service Income,Credit,UPI,Starbucks,1864.61,-522887.78,Sydney
+T0467,06-03-2023,Expense,Utilities,Debit,Credit Card,Google,3889.31,-526777.09,Dubai
+T0468,12-10-2023,Revenue,Sales,Credit,Cheque,Amazon,315.79,-526461.3,New York
+T0469,15-05-2021,Revenue,Service Income,Credit,Bank Transfer,Nike,4609.11,-521852.19,London
+T0470,13-03-2020,Liabilities,Loans,Debit,Bank Transfer,Tesla,2139.66,-523991.85,Singapore
+T0471,17-10-2021,Assets,Cash,Debit,Cheque,Microsoft,685.06,-524676.91,Singapore
+T0472,17-04-2020,Expense,Rent,Debit,Cheque,Amazon,4774.99,-529451.9,New York
+T0473,10-08-2022,Assets,Inventory,Debit,Bank Transfer,Walmart,2810.15,-532262.05,New York
+T0474,25-01-2022,Expense,Utilities,Debit,Cheque,Google,3723.92,-535985.97,London
+T0475,08-08-2022,Assets,Equipment,Debit,UPI,Tesla,3689.07,-539675.04,Dubai
+T0476,17-05-2021,Expense,Salaries,Debit,UPI,Amazon,1241.69,-540916.73,Mumbai
+T0477,26-07-2023,Revenue,Service Income,Credit,Cash,Nike,4260.13,-536656.6,Singapore
+T0478,21-09-2021,Revenue,Sales,Credit,Cheque,Tesla,2157.1,-534499.5,New York
+T0479,18-10-2020,Assets,Cash,Debit,Cash,Tesla,4496.71,-538996.21,Dubai
+T0480,25-04-2022,Assets,Inventory,Debit,Cash,Uber,568.33,-539564.54,London
+T0481,29-07-2023,Liabilities,Loans,Debit,Cheque,Uber,405.19,-539969.73,Singapore
+T0482,24-09-2020,Expense,Utilities,Debit,Bank Transfer,Microsoft,4637.61,-544607.34,Sydney
+T0483,06-12-2023,Assets,Inventory,Debit,UPI,Google,1244.7,-545852.04,London
+T0484,05-10-2020,Revenue,Sales,Credit,Cash,Apple,2302.88,-543549.16,Mumbai
+T0485,12-04-2022,Revenue,Other Income,Credit,Bank Transfer,Tesla,2314.39,-541234.77,Sydney
+T0486,26-06-2021,Revenue,Sales,Credit,Credit Card,Google,4149.29,-537085.48,Singapore
+T0487,20-05-2023,Revenue,Sales,Credit,Bank Transfer,Apple,546.94,-536538.54,London
+T0488,29-12-2021,Liabilities,Loans,Debit,Bank Transfer,Google,4118.44,-540656.98,London
+T0489,04-03-2020,Liabilities,Accounts Payable,Debit,Cheque,Starbucks,1324.28,-541981.26,Sydney
+T0490,27-07-2020,Expense,Salaries,Debit,Cash,Amazon,4168.82,-546150.08,London
+T0491,24-09-2020,Expense,Marketing,Debit,Bank Transfer,Walmart,2953.39,-549103.47,Mumbai
+T0492,02-06-2020,Revenue,Sales,Credit,Credit Card,Adidas,4065.56,-545037.91,New York
+T0493,10-11-2021,Revenue,Sales,Credit,UPI,Amazon,923.15,-544114.76,Dubai
+T0494,06-06-2022,Liabilities,Accounts Payable,Debit,Cash,Nike,3447.74,-547562.5,London
+T0495,25-12-2021,Expense,Rent,Debit,Bank Transfer,Google,2285.46,-549847.96,London
+T0496,11-03-2020,Expense,Utilities,Debit,UPI,Nike,4425.62,-554273.58,Sydney
+T0497,04-05-2020,Revenue,Service Income,Credit,UPI,Apple,2154.25,-552119.33,Singapore
+T0498,12-12-2022,Expense,Miscellaneous,Debit,Cash,Nike,3931.39,-556050.72,Mumbai
+T0499,09-09-2022,Liabilities,Accounts Payable,Debit,Cheque,Starbucks,1675.86,-557726.58,Mumbai
+T0500,03-01-2021,Revenue,Service Income,Credit,Cheque,Tesla,243.59,-557482.99,Mumbai
+T0501,29-04-2020,Liabilities,Accounts Payable,Debit,Cheque,Tesla,4872.5,-562355.49,New York
+T0502,22-05-2021,Expense,Utilities,Debit,Cheque,Amazon,3843.84,-566199.33,London
+T0503,25-03-2023,Liabilities,Accounts Payable,Debit,Credit Card,Apple,1259.1,-567458.43,Mumbai
+T0504,29-11-2023,Assets,Equipment,Debit,Cash,Microsoft,4743.04,-572201.47,Dubai
+T0505,18-10-2020,Expense,Marketing,Debit,Cheque,Google,960.23,-573161.7,New York
+T0506,03-07-2020,Revenue,Sales,Credit,Cheque,Tesla,197.65,-572964.05,Sydney
+T0507,02-01-2020,Assets,Equipment,Debit,Credit Card,Apple,1769.72,-574733.77,London
+T0508,24-10-2021,Revenue,Sales,Credit,Credit Card,Uber,3553.01,-571180.76,London
+T0509,15-08-2020,Assets,Cash,Debit,Bank Transfer,Nike,2971.48,-574152.24,Mumbai
+T0510,10-09-2021,Assets,Cash,Debit,Credit Card,Nike,3980.03,-578132.27,Sydney
+T0511,22-08-2023,Assets,Cash,Debit,Cheque,Uber,3956.26,-582088.53,London
+T0512,25-09-2023,Expense,Marketing,Debit,Bank Transfer,Google,724.01,-582812.54,Singapore
+T0513,04-01-2020,Liabilities,Loans,Debit,Credit Card,Uber,1659.26,-584471.8,Dubai
+T0514,28-03-2021,Revenue,Service Income,Credit,Credit Card,Microsoft,3752.18,-580719.62,London
+T0515,11-12-2021,Assets,Cash,Debit,Cash,Microsoft,2288.49,-583008.11,Mumbai
+T0516,05-03-2021,Expense,Salaries,Debit,Bank Transfer,Google,3956.4,-586964.51,Singapore
+T0517,03-01-2020,Revenue,Service Income,Credit,UPI,Nike,4848.6,-582115.91,Sydney
+T0518,06-10-2022,Liabilities,Accounts Payable,Debit,Cheque,Nike,597,-582712.91,Sydney
+T0519,29-03-2023,Expense,Rent,Debit,UPI,Walmart,4016.05,-586728.96,New York
+T0520,26-08-2021,Revenue,Service Income,Credit,Bank Transfer,Walmart,463.58,-586265.38,London
+T0521,07-02-2022,Expense,Salaries,Debit,Cheque,Walmart,1755.96,-588021.34,Dubai
+T0522,15-09-2022,Revenue,Service Income,Credit,Credit Card,Uber,4459.79,-583561.55,London
+T0523,19-04-2020,Revenue,Service Income,Credit,Credit Card,Tesla,2105.47,-581456.08,Dubai
+T0524,11-01-2023,Assets,Equipment,Debit,Bank Transfer,Google,1263.99,-582720.07,New York
+T0525,15-03-2022,Liabilities,Loans,Debit,Cash,Microsoft,118.7,-582838.77,New York
+T0526,26-08-2021,Liabilities,Loans,Debit,Cash,Amazon,1114.07,-583952.84,Singapore
+T0527,20-08-2021,Revenue,Service Income,Credit,Cash,Google,3945.9,-580006.94,Sydney
+T0528,28-09-2022,Assets,Cash,Debit,Cheque,Nike,1005.92,-581012.86,Sydney
+T0529,26-01-2022,Expense,Marketing,Debit,Cash,Google,2254.73,-583267.59,Mumbai
+T0530,08-04-2021,Assets,Equipment,Debit,Cash,Apple,3785.95,-587053.54,Singapore
+T0531,17-07-2020,Revenue,Other Income,Credit,Bank Transfer,Starbucks,2128.53,-584925.01,Dubai
+T0532,10-04-2021,Revenue,Service Income,Credit,Cheque,Nike,4831.58,-580093.43,Singapore
+T0533,30-08-2022,Expense,Marketing,Debit,Bank Transfer,Walmart,2034.54,-582127.97,Singapore
+T0534,12-03-2020,Expense,Salaries,Debit,UPI,Apple,4750.4,-586878.37,London
+T0535,09-03-2021,Expense,Rent,Debit,Cash,Nike,484.01,-587362.38,Singapore
+T0536,10-06-2022,Expense,Rent,Debit,Cheque,Google,1666.77,-589029.15,Singapore
+T0537,17-05-2020,Revenue,Service Income,Credit,Cheque,Nike,2805.07,-586224.08,Mumbai
+T0538,30-11-2022,Liabilities,Loans,Debit,Cheque,Uber,2660.55,-588884.63,Sydney
+T0539,18-08-2020,Liabilities,Loans,Debit,Credit Card,Uber,2980.88,-591865.51,New York
+T0540,04-08-2020,Revenue,Service Income,Credit,Cheque,Microsoft,4401.68,-587463.83,Mumbai
+T0541,23-02-2022,Liabilities,Accounts Payable,Debit,Cash,Apple,1449.53,-588913.36,London
+T0542,20-06-2023,Liabilities,Loans,Debit,UPI,Microsoft,3483.52,-592396.88,New York
+T0543,31-08-2022,Assets,Inventory,Debit,Cash,Microsoft,4105.19,-596502.07,Mumbai
+T0544,28-09-2021,Assets,Inventory,Debit,Cash,Tesla,758.49,-597260.56,Singapore
+T0545,26-06-2022,Assets,Inventory,Debit,UPI,Uber,3263.22,-600523.78,London
+T0546,23-06-2022,Expense,Marketing,Debit,UPI,Starbucks,4349.23,-604873.01,New York
+T0547,21-11-2022,Expense,Salaries,Debit,Bank Transfer,Starbucks,2076.59,-606949.6,Dubai
+T0548,10-03-2023,Revenue,Sales,Credit,Credit Card,Tesla,4201.19,-602748.41,London
+T0549,08-03-2020,Liabilities,Loans,Debit,Bank Transfer,Tesla,1442.49,-604190.9,Sydney
+T0550,31-10-2022,Liabilities,Loans,Debit,Cash,Tesla,1925.09,-606115.99,Dubai
+T0551,02-07-2022,Expense,Marketing,Debit,Cheque,Starbucks,1813.82,-607929.81,London
+T0552,13-06-2021,Revenue,Service Income,Credit,Cash,Nike,343.29,-607586.52,Dubai
+T0553,14-03-2021,Expense,Rent,Debit,Credit Card,Google,3292.78,-610879.3,Dubai
+T0554,11-02-2020,Revenue,Service Income,Credit,Credit Card,Apple,3045.6,-607833.7,New York
+T0555,03-04-2021,Assets,Equipment,Debit,Bank Transfer,Google,2176.65,-610010.35,Sydney
+T0556,15-12-2021,Liabilities,Accounts Payable,Debit,Credit Card,Adidas,1580.51,-611590.86,Dubai
+T0557,01-07-2023,Liabilities,Loans,Debit,Cash,Starbucks,4997.2,-616588.06,Mumbai
+T0558,23-02-2023,Assets,Inventory,Debit,Cash,Adidas,412.8,-617000.86,Mumbai
+T0559,04-08-2023,Assets,Inventory,Debit,Bank Transfer,Google,1022.96,-618023.82,Dubai
+T0560,07-05-2021,Revenue,Other Income,Credit,UPI,Microsoft,3435.7,-614588.12,Singapore
+T0561,22-02-2020,Liabilities,Accounts Payable,Debit,Bank Transfer,Nike,2082.53,-616670.65,Singapore
+T0562,13-03-2020,Expense,Utilities,Debit,Credit Card,Starbucks,3227.74,-619898.39,Sydney
+T0563,07-10-2023,Assets,Equipment,Debit,Bank Transfer,Apple,4219.13,-624117.52,Dubai
+T0564,05-01-2021,Assets,Cash,Debit,UPI,Apple,3730.5,-627848.02,Singapore
+T0565,18-02-2023,Expense,Utilities,Debit,Cash,Tesla,1840.89,-629688.91,Singapore
+T0566,20-09-2021,Liabilities,Accounts Payable,Debit,Bank Transfer,Google,2969.3,-632658.21,Sydney
+T0567,29-08-2020,Liabilities,Loans,Debit,Cheque,Uber,4727.07,-637385.28,New York
+T0568,25-08-2022,Expense,Miscellaneous,Debit,Cash,Nike,2696.21,-640081.49,Sydney
+T0569,20-04-2020,Expense,Rent,Debit,Credit Card,Microsoft,2105.04,-642186.53,Dubai
+T0570,26-07-2022,Expense,Utilities,Debit,Credit Card,Walmart,2489.15,-644675.68,Singapore
+T0571,28-12-2020,Assets,Equipment,Debit,Cash,Amazon,2315.06,-646990.74,London
+T0572,11-12-2020,Expense,Marketing,Debit,Cash,Apple,3110.95,-650101.69,Singapore
+T0573,29-05-2022,Liabilities,Accounts Payable,Debit,UPI,Nike,122.88,-650224.57,Dubai
+T0574,12-02-2021,Assets,Cash,Debit,Bank Transfer,Starbucks,1033.83,-651258.4,Singapore
+T0575,09-01-2020,Expense,Rent,Debit,Bank Transfer,Google,731.76,-651990.16,Sydney
+T0576,27-10-2022,Assets,Cash,Debit,Cash,Amazon,1561.19,-653551.35,Mumbai
+T0577,22-07-2022,Assets,Inventory,Debit,Credit Card,Microsoft,4981.08,-658532.43,Sydney
+T0578,05-01-2022,Expense,Rent,Debit,UPI,Amazon,1219.25,-659751.68,Singapore
+T0579,25-09-2020,Expense,Salaries,Debit,Cheque,Starbucks,928.03,-660679.71,Mumbai
+T0580,27-12-2023,Revenue,Service Income,Credit,Bank Transfer,Starbucks,3153.36,-657526.35,Dubai
+T0581,08-04-2020,Revenue,Other Income,Credit,Cash,Amazon,3479.77,-654046.58,Sydney
+T0582,28-06-2022,Liabilities,Loans,Debit,Cheque,Google,2424.54,-656471.12,London
+T0583,24-02-2021,Revenue,Service Income,Credit,UPI,Walmart,3346.17,-653124.95,Mumbai
+T0584,29-06-2023,Expense,Marketing,Debit,Cash,Starbucks,3621.95,-656746.9,New York
+T0585,01-08-2021,Revenue,Sales,Credit,UPI,Tesla,3084.11,-653662.79,Mumbai
+T0586,07-12-2022,Expense,Utilities,Debit,UPI,Google,885.83,-654548.62,Dubai
+T0587,13-10-2022,Expense,Marketing,Debit,Bank Transfer,Tesla,113.42,-654662.04,Singapore
+T0588,01-07-2020,Revenue,Other Income,Credit,UPI,Apple,4752.29,-649909.75,Dubai
+T0589,02-06-2020,Revenue,Service Income,Credit,Credit Card,Adidas,4944.46,-644965.29,Mumbai
+T0590,24-06-2021,Liabilities,Loans,Debit,Cash,Apple,4383.29,-649348.58,Mumbai
+T0591,07-01-2022,Assets,Inventory,Debit,Cash,Walmart,4271.1,-653619.68,New York
+T0592,20-01-2020,Expense,Rent,Debit,Bank Transfer,Microsoft,4483.19,-658102.87,Dubai
+T0593,03-07-2021,Revenue,Service Income,Credit,Bank Transfer,Apple,657.78,-657445.09,Sydney
+T0594,23-07-2022,Assets,Inventory,Debit,UPI,Nike,3279.35,-660724.44,London
+T0595,19-08-2020,Expense,Salaries,Debit,Credit Card,Walmart,2138.54,-662862.98,Dubai
+T0596,15-09-2022,Liabilities,Loans,Debit,Cheque,Nike,3917.91,-666780.89,Dubai
+T0597,29-02-2020,Expense,Marketing,Debit,UPI,Walmart,4449.21,-671230.1,Sydney
+T0598,04-04-2020,Revenue,Service Income,Credit,Bank Transfer,Amazon,3552.38,-667677.72,Singapore
+T0599,10-12-2022,Expense,Utilities,Debit,Cheque,Starbucks,3472.38,-671150.1,Dubai
+T0600,14-07-2020,Liabilities,Loans,Debit,UPI,Microsoft,3352.18,-674502.28,Singapore
+T0601,27-02-2022,Expense,Miscellaneous,Debit,Cheque,Amazon,157.06,-674659.34,London
+T0602,01-11-2022,Liabilities,Accounts Payable,Debit,Credit Card,Walmart,3782.01,-678441.35,Mumbai
+T0603,08-05-2021,Assets,Inventory,Debit,Cash,Starbucks,1191.26,-679632.61,Singapore
+T0604,14-02-2022,Liabilities,Loans,Debit,Cash,Adidas,2276.53,-681909.14,Dubai
+T0605,06-07-2022,Revenue,Service Income,Credit,UPI,Microsoft,681.66,-681227.48,Sydney
+T0606,31-08-2023,Revenue,Sales,Credit,UPI,Nike,275.58,-680951.9,Dubai
+T0607,01-01-2020,Revenue,Other Income,Credit,Cheque,Google,4461.54,-676490.36,Dubai
+T0608,27-02-2021,Liabilities,Accounts Payable,Debit,Bank Transfer,Amazon,4101.28,-680591.64,Sydney
+T0609,10-11-2021,Liabilities,Accounts Payable,Debit,UPI,Walmart,577.44,-681169.08,Singapore
+T0610,30-03-2021,Revenue,Service Income,Credit,Bank Transfer,Google,2783.68,-678385.4,Mumbai
+T0611,08-12-2023,Revenue,Sales,Credit,Credit Card,Adidas,788.2,-677597.2,Singapore
+T0612,18-04-2022,Revenue,Service Income,Credit,Cheque,Tesla,1018.96,-676578.24,Sydney
+T0613,17-03-2021,Liabilities,Loans,Debit,Bank Transfer,Walmart,3810.03,-680388.27,New York
+T0614,20-07-2023,Revenue,Service Income,Credit,UPI,Uber,4785.33,-675602.94,London
+T0615,18-10-2022,Revenue,Other Income,Credit,Cash,Starbucks,4683.01,-670919.93,Dubai
+T0616,16-09-2022,Expense,Miscellaneous,Debit,Credit Card,Apple,607.41,-671527.34,Singapore
+T0617,14-05-2023,Assets,Equipment,Debit,UPI,Nike,4899.55,-676426.89,Singapore
+T0618,23-05-2021,Assets,Inventory,Debit,Bank Transfer,Google,2318.94,-678745.83,London
+T0619,09-10-2020,Liabilities,Accounts Payable,Debit,Cheque,Microsoft,3588.18,-682334.01,Dubai
+T0620,19-07-2023,Expense,Rent,Debit,Credit Card,Uber,3600.48,-685934.49,Singapore
+T0621,08-12-2021,Expense,Rent,Debit,Cheque,Starbucks,3502.13,-689436.62,Mumbai
+T0622,25-12-2023,Revenue,Service Income,Credit,Cheque,Adidas,2955.75,-686480.87,Singapore
+T0623,25-12-2023,Liabilities,Accounts Payable,Debit,UPI,Amazon,2661.38,-689142.25,New York
+T0624,19-02-2022,Expense,Salaries,Debit,Cash,Tesla,1408.19,-690550.44,London
+T0625,09-08-2021,Assets,Cash,Debit,Cash,Google,1099.6,-691650.04,Dubai
+T0626,07-03-2020,Assets,Inventory,Debit,Cash,Uber,4353.37,-696003.41,Singapore
+T0627,24-02-2023,Expense,Miscellaneous,Debit,UPI,Tesla,2603.52,-698606.93,Singapore
+T0628,12-08-2021,Revenue,Service Income,Credit,UPI,Nike,4787.84,-693819.09,Singapore
+T0629,02-10-2021,Revenue,Sales,Credit,Bank Transfer,Tesla,3140.75,-690678.34,Sydney
+T0630,06-04-2021,Assets,Equipment,Debit,Cheque,Uber,1062.7,-691741.04,Singapore
+T0631,31-01-2021,Assets,Inventory,Debit,Credit Card,Walmart,1016.19,-692757.23,London
+T0632,18-11-2022,Revenue,Service Income,Credit,Cash,Nike,1467.65,-691289.58,Mumbai
+T0633,23-09-2020,Expense,Miscellaneous,Debit,Bank Transfer,Amazon,1719.76,-693009.34,Singapore
+T0634,13-11-2020,Revenue,Sales,Credit,Bank Transfer,Uber,349.19,-692660.15,Singapore
+T0635,14-06-2023,Assets,Inventory,Debit,Cheque,Starbucks,1854.62,-694514.77,Singapore
+T0636,12-10-2021,Expense,Rent,Debit,Cheque,Walmart,3952.67,-698467.44,London
+T0637,01-05-2022,Liabilities,Loans,Debit,Bank Transfer,Tesla,4428.64,-702896.08,Singapore
+T0638,10-11-2021,Assets,Inventory,Debit,Bank Transfer,Tesla,4756.51,-707652.59,Dubai
+T0639,22-12-2022,Liabilities,Loans,Debit,Cash,Microsoft,2283.77,-709936.36,Singapore
+T0640,10-06-2023,Expense,Salaries,Debit,Bank Transfer,Nike,4588.07,-714524.43,New York
+T0641,01-03-2022,Assets,Equipment,Debit,Bank Transfer,Amazon,4565.55,-719089.98,Mumbai
+T0642,19-11-2022,Liabilities,Accounts Payable,Debit,Cash,Google,4501.58,-723591.56,London
+T0643,18-10-2021,Revenue,Sales,Credit,Credit Card,Starbucks,2712.71,-720878.85,Singapore
+T0644,14-05-2020,Expense,Rent,Debit,UPI,Walmart,1107.34,-721986.19,Singapore
+T0645,10-06-2022,Revenue,Other Income,Credit,Credit Card,Amazon,2350.2,-719635.99,Mumbai
+T0646,18-03-2020,Revenue,Sales,Credit,Cash,Apple,3991.65,-715644.34,Dubai
+T0647,24-05-2020,Expense,Utilities,Debit,UPI,Nike,2310.52,-717954.86,Sydney
+T0648,05-06-2022,Assets,Cash,Debit,UPI,Walmart,2720.69,-720675.55,Singapore
+T0649,20-06-2023,Revenue,Other Income,Credit,Cheque,Amazon,3534.32,-717141.23,New York
+T0650,02-01-2022,Revenue,Service Income,Credit,Bank Transfer,Uber,523.88,-716617.35,Sydney
+T0651,20-02-2022,Liabilities,Loans,Debit,UPI,Apple,2713.99,-719331.34,London
+T0652,11-03-2022,Assets,Equipment,Debit,Credit Card,Google,3418.72,-722750.06,Singapore
+T0653,19-08-2023,Assets,Cash,Debit,Cheque,Starbucks,792.73,-723542.79,New York
+T0654,11-01-2020,Liabilities,Loans,Debit,Bank Transfer,Tesla,3766.65,-727309.44,Singapore
+T0655,05-12-2021,Expense,Marketing,Debit,Cheque,Apple,888.68,-728198.12,London
+T0656,17-06-2023,Assets,Cash,Debit,Cash,Apple,3387.79,-731585.91,Dubai
+T0657,21-04-2020,Liabilities,Loans,Debit,Bank Transfer,Walmart,1328.37,-732914.28,London
+T0658,04-04-2023,Liabilities,Accounts Payable,Debit,Bank Transfer,Apple,3389.35,-736303.63,London
+T0659,23-07-2020,Assets,Equipment,Debit,Cash,Tesla,1657.15,-737960.78,Sydney
+T0660,03-11-2021,Assets,Equipment,Debit,Cheque,Apple,2871.2,-740831.98,Mumbai
+T0661,09-10-2021,Liabilities,Loans,Debit,Cash,Microsoft,1306.26,-742138.24,London
+T0662,29-12-2023,Liabilities,Accounts Payable,Debit,Bank Transfer,Apple,3429.94,-745568.18,Mumbai
+T0663,09-09-2022,Liabilities,Accounts Payable,Debit,Bank Transfer,Google,2486.16,-748054.34,New York
+T0664,25-12-2020,Revenue,Service Income,Credit,Credit Card,Starbucks,1062.52,-746991.82,Singapore
+T0665,07-07-2023,Revenue,Other Income,Credit,Cash,Amazon,4262.98,-742728.84,Singapore
+T0666,04-03-2020,Liabilities,Loans,Debit,Cash,Starbucks,1377.02,-744105.86,Dubai
+T0667,24-08-2022,Expense,Utilities,Debit,UPI,Tesla,4468.04,-748573.9,Dubai
+T0668,18-08-2021,Expense,Marketing,Debit,Cheque,Starbucks,543.71,-749117.61,Mumbai
+T0669,25-10-2022,Revenue,Other Income,Credit,Credit Card,Uber,3452.39,-745665.22,Dubai
+T0670,14-10-2020,Liabilities,Loans,Debit,Credit Card,Uber,4748.69,-750413.91,Singapore
+T0671,26-10-2020,Liabilities,Accounts Payable,Debit,Cash,Tesla,3831.21,-754245.12,London
+T0672,08-05-2020,Assets,Inventory,Debit,Credit Card,Amazon,3376.07,-757621.19,Dubai
+T0673,09-01-2022,Liabilities,Accounts Payable,Debit,UPI,Amazon,295.53,-757916.72,Singapore
+T0674,25-10-2021,Revenue,Other Income,Credit,Cheque,Google,4190.87,-753725.85,Mumbai
+T0675,31-03-2023,Expense,Marketing,Debit,UPI,Microsoft,2979.63,-756705.48,New York
+T0676,24-11-2022,Assets,Inventory,Debit,Credit Card,Starbucks,2088.63,-758794.11,Mumbai
+T0677,24-09-2022,Liabilities,Loans,Debit,Cheque,Apple,2255.5,-761049.61,London
+T0678,06-06-2020,Assets,Cash,Debit,Credit Card,Apple,871.05,-761920.66,Dubai
+T0679,30-08-2020,Expense,Marketing,Debit,Bank Transfer,Walmart,2459.43,-764380.09,Sydney
+T0680,08-09-2022,Expense,Miscellaneous,Debit,Credit Card,Nike,209.99,-764590.08,New York
+T0681,18-09-2020,Expense,Rent,Debit,Cheque,Amazon,4464.91,-769054.99,London
+T0682,24-04-2020,Expense,Utilities,Debit,Credit Card,Starbucks,4795.37,-773850.36,Dubai
+T0683,28-02-2023,Revenue,Other Income,Credit,Bank Transfer,Walmart,1161.31,-772689.05,Dubai
+T0684,23-08-2022,Liabilities,Loans,Debit,Credit Card,Nike,3044.11,-775733.16,Dubai
+T0685,07-01-2021,Assets,Cash,Debit,Bank Transfer,Adidas,3023.01,-778756.17,New York
+T0686,15-04-2021,Liabilities,Accounts Payable,Debit,Credit Card,Walmart,181.16,-778937.33,Dubai
+T0687,29-10-2022,Liabilities,Loans,Debit,Cheque,Walmart,969.37,-779906.7,Dubai
+T0688,13-05-2023,Revenue,Other Income,Credit,Cheque,Walmart,556.63,-779350.07,Singapore
+T0689,23-09-2020,Revenue,Other Income,Credit,UPI,Starbucks,2161.35,-777188.72,New York
+T0690,29-11-2023,Liabilities,Loans,Debit,UPI,Nike,1817.54,-779006.26,Singapore
+T0691,27-11-2023,Revenue,Service Income,Credit,Credit Card,Google,2437.99,-776568.27,London
+T0692,20-06-2020,Assets,Equipment,Debit,Cheque,Nike,1363.24,-777931.51,New York
+T0693,23-12-2023,Revenue,Other Income,Credit,Cheque,Walmart,2646.83,-775284.68,Sydney
+T0694,02-09-2023,Expense,Utilities,Debit,UPI,Microsoft,622.26,-775906.94,Sydney
+T0695,27-08-2023,Assets,Inventory,Debit,Cheque,Nike,2866.88,-778773.82,Dubai
+T0696,18-07-2021,Liabilities,Loans,Debit,UPI,Starbucks,3940.56,-782714.38,Sydney
+T0697,01-01-2021,Assets,Equipment,Debit,Cheque,Adidas,1343.51,-784057.89,Mumbai
+T0698,29-03-2023,Assets,Equipment,Debit,UPI,Apple,4289.49,-788347.38,Singapore
+T0699,31-08-2020,Expense,Marketing,Debit,Credit Card,Walmart,1150.84,-789498.22,Sydney
+T0700,24-11-2021,Revenue,Sales,Credit,UPI,Amazon,4041.41,-785456.81,London
+T0701,23-08-2022,Liabilities,Loans,Debit,Cash,Google,1186.67,-786643.48,New York
+T0702,01-06-2023,Revenue,Other Income,Credit,UPI,Nike,3108.43,-783535.05,Dubai
+T0703,09-08-2021,Revenue,Sales,Credit,UPI,Adidas,152.48,-783382.57,Singapore
+T0704,27-11-2022,Assets,Cash,Debit,Cash,Uber,2601.68,-785984.25,Singapore
+T0705,19-04-2021,Expense,Salaries,Debit,Bank Transfer,Tesla,3309.59,-789293.84,London
+T0706,26-06-2020,Assets,Inventory,Debit,Bank Transfer,Nike,2086.71,-791380.55,London
+T0707,26-11-2022,Revenue,Other Income,Credit,Cash,Walmart,2793,-788587.55,Singapore
+T0708,19-02-2023,Assets,Inventory,Debit,Bank Transfer,Tesla,3071.18,-791658.73,London
+T0709,20-07-2022,Liabilities,Loans,Debit,Bank Transfer,Apple,2094.96,-793753.69,New York
+T0710,18-02-2023,Revenue,Other Income,Credit,Bank Transfer,Microsoft,4740.38,-789013.31,Dubai
+T0711,11-06-2021,Assets,Equipment,Debit,UPI,Nike,2859.53,-791872.84,London
+T0712,26-11-2021,Liabilities,Accounts Payable,Debit,Cheque,Amazon,2461.65,-794334.49,Mumbai
+T0713,18-05-2020,Liabilities,Loans,Debit,Credit Card,Microsoft,2120.89,-796455.38,Mumbai
+T0714,23-11-2022,Revenue,Other Income,Credit,Bank Transfer,Tesla,1507.72,-794947.66,Sydney
+T0715,11-10-2023,Assets,Cash,Debit,Cheque,Apple,2435.12,-797382.78,Mumbai
+T0716,23-03-2021,Assets,Cash,Debit,Credit Card,Adidas,3711.85,-801094.63,London
+T0717,10-05-2021,Assets,Cash,Debit,Credit Card,Tesla,4191.21,-805285.84,Dubai
+T0718,30-12-2021,Expense,Salaries,Debit,Cash,Walmart,3411.48,-808697.32,Singapore
+T0719,05-10-2022,Revenue,Other Income,Credit,Cash,Adidas,1918.86,-806778.46,Mumbai
+T0720,05-10-2022,Assets,Inventory,Debit,Credit Card,Starbucks,1473.31,-808251.77,London
+T0721,27-03-2023,Expense,Salaries,Debit,Cheque,Nike,2443.77,-810695.54,Dubai
+T0722,07-03-2020,Assets,Inventory,Debit,Credit Card,Adidas,4884.89,-815580.43,Singapore
+T0723,27-11-2022,Liabilities,Accounts Payable,Debit,Cash,Amazon,3403.1,-818983.53,Sydney
+T0724,04-04-2023,Revenue,Service Income,Credit,Bank Transfer,Uber,4323.03,-814660.5,London
+T0725,28-01-2023,Assets,Cash,Debit,Bank Transfer,Adidas,4796.78,-819457.28,Mumbai
+T0726,19-01-2022,Expense,Marketing,Debit,UPI,Tesla,2153.56,-821610.84,Mumbai
+T0727,17-01-2022,Liabilities,Accounts Payable,Debit,UPI,Apple,2899.91,-824510.75,Dubai
+T0728,05-11-2023,Expense,Salaries,Debit,Bank Transfer,Tesla,2821.17,-827331.92,Sydney
+T0729,05-02-2021,Expense,Rent,Debit,UPI,Amazon,965.38,-828297.3,Sydney
+T0730,02-10-2020,Assets,Inventory,Debit,Bank Transfer,Google,2854.48,-831151.78,Dubai
+T0731,07-04-2020,Liabilities,Loans,Debit,Credit Card,Amazon,1155.79,-832307.57,Mumbai
+T0732,02-09-2022,Revenue,Service Income,Credit,Bank Transfer,Google,1868.71,-830438.86,Dubai
+T0733,15-02-2023,Assets,Inventory,Debit,Cash,Nike,694.06,-831132.92,Singapore
+T0734,25-05-2023,Expense,Miscellaneous,Debit,Cheque,Starbucks,955.24,-832088.16,Mumbai
+T0735,28-12-2021,Assets,Equipment,Debit,Cheque,Adidas,3896.25,-835984.41,Sydney
+T0736,09-06-2020,Liabilities,Accounts Payable,Debit,UPI,Apple,4354.46,-840338.87,Singapore
+T0737,21-11-2021,Liabilities,Accounts Payable,Debit,Cash,Walmart,893.8,-841232.67,London
+T0738,04-10-2021,Assets,Equipment,Debit,Bank Transfer,Google,3066.39,-844299.06,Sydney
+T0739,09-07-2021,Liabilities,Accounts Payable,Debit,Cheque,Starbucks,4831.08,-849130.14,Sydney
+T0740,08-12-2020,Expense,Salaries,Debit,Credit Card,Tesla,3343.91,-852474.05,Singapore
+T0741,06-12-2023,Revenue,Sales,Credit,Credit Card,Nike,604.75,-851869.3,New York
+T0742,27-08-2022,Revenue,Sales,Credit,UPI,Starbucks,3848.48,-848020.82,New York
+T0743,31-07-2020,Assets,Equipment,Debit,Credit Card,Walmart,3308.68,-851329.5,Sydney
+T0744,25-09-2021,Expense,Rent,Debit,Bank Transfer,Adidas,3169.76,-854499.26,London
+T0745,14-12-2022,Expense,Salaries,Debit,Cash,Microsoft,4315.81,-858815.07,Mumbai
+T0746,02-09-2022,Liabilities,Accounts Payable,Debit,Cheque,Adidas,762.06,-859577.13,Singapore
+T0747,09-01-2023,Expense,Miscellaneous,Debit,Cheque,Adidas,3192.13,-862769.26,Singapore
+T0748,01-03-2023,Liabilities,Accounts Payable,Debit,Bank Transfer,Adidas,2744.37,-865513.63,New York
+T0749,23-06-2022,Assets,Inventory,Debit,UPI,Google,863.02,-866376.65,New York
+T0750,01-01-2020,Expense,Utilities,Debit,Bank Transfer,Adidas,2721.98,-869098.63,Singapore
+T0751,04-10-2022,Liabilities,Accounts Payable,Debit,Cash,Nike,4010.03,-873108.66,Dubai
+T0752,18-04-2021,Revenue,Other Income,Credit,Bank Transfer,Tesla,2117.51,-870991.15,Dubai
+T0753,14-06-2022,Liabilities,Loans,Debit,Credit Card,Nike,4159.29,-875150.44,London
+T0754,22-06-2021,Revenue,Service Income,Credit,Credit Card,Starbucks,3846.24,-871304.2,Dubai
+T0755,22-11-2023,Assets,Inventory,Debit,Cheque,Google,2123.23,-873427.43,New York
+T0756,08-01-2021,Expense,Utilities,Debit,Cash,Adidas,3126.87,-876554.3,Mumbai
+T0757,05-12-2023,Liabilities,Loans,Debit,Bank Transfer,Amazon,845.53,-877399.83,Dubai
+T0758,15-02-2020,Expense,Salaries,Debit,Bank Transfer,Google,712.69,-878112.52,Sydney
+T0759,17-01-2020,Expense,Salaries,Debit,Credit Card,Amazon,2518.54,-880631.06,Mumbai
+T0760,10-05-2022,Assets,Inventory,Debit,Bank Transfer,Adidas,3514.98,-884146.04,New York
+T0761,07-11-2021,Revenue,Sales,Credit,Cash,Google,3900.7,-880245.34,New York
+T0762,17-01-2023,Liabilities,Loans,Debit,Credit Card,Google,4104.53,-884349.87,New York
+T0763,06-09-2020,Expense,Marketing,Debit,UPI,Tesla,3714.33,-888064.2,New York
+T0764,11-02-2021,Liabilities,Loans,Debit,Cheque,Tesla,2416.85,-890481.05,Singapore
+T0765,01-10-2021,Assets,Cash,Debit,Cash,Starbucks,2652.54,-893133.59,Mumbai
+T0766,12-09-2022,Assets,Cash,Debit,Bank Transfer,Amazon,4331.92,-897465.51,London
+T0767,19-08-2020,Expense,Marketing,Debit,Bank Transfer,Amazon,920.07,-898385.58,Mumbai
+T0768,12-04-2023,Revenue,Service Income,Credit,Credit Card,Amazon,4847.29,-893538.29,Dubai
+T0769,15-11-2023,Liabilities,Loans,Debit,Bank Transfer,Walmart,1318.74,-894857.03,Sydney
+T0770,06-07-2020,Assets,Equipment,Debit,Cash,Amazon,1842.04,-896699.07,London
+T0771,07-12-2023,Revenue,Sales,Credit,UPI,Tesla,1652.02,-895047.05,Dubai
+T0772,13-08-2023,Assets,Inventory,Debit,Credit Card,Amazon,3477.32,-898524.37,Mumbai
+T0773,02-10-2020,Assets,Cash,Debit,UPI,Adidas,2839.22,-901363.59,Dubai
+T0774,28-11-2023,Liabilities,Loans,Debit,Cheque,Apple,2763.74,-904127.33,Mumbai
+T0775,17-08-2022,Assets,Equipment,Debit,Cheque,Apple,437.5,-904564.83,London
+T0776,09-07-2022,Assets,Inventory,Debit,Cheque,Microsoft,2324.99,-906889.82,Singapore
+T0777,02-11-2022,Liabilities,Loans,Debit,Cash,Uber,4298.46,-911188.28,Dubai
+T0778,04-05-2021,Assets,Equipment,Debit,Cash,Starbucks,4113.34,-915301.62,London
+T0779,09-12-2022,Liabilities,Loans,Debit,Cheque,Google,1680.74,-916982.36,Singapore
+T0780,21-10-2021,Revenue,Sales,Credit,Cheque,Walmart,314.51,-916667.85,London
+T0781,31-12-2020,Revenue,Sales,Credit,Cash,Adidas,1038.92,-915628.93,New York
+T0782,15-03-2023,Liabilities,Accounts Payable,Debit,Cheque,Uber,3536.44,-919165.37,Mumbai
+T0783,10-04-2020,Assets,Cash,Debit,Cheque,Walmart,164.12,-919329.49,London
+T0784,04-09-2023,Liabilities,Loans,Debit,UPI,Amazon,1868.54,-921198.03,Singapore
+T0785,01-05-2022,Assets,Equipment,Debit,Cash,Uber,1402.5,-922600.53,New York
+T0786,24-05-2020,Assets,Cash,Debit,Credit Card,Starbucks,575.88,-923176.41,Singapore
+T0787,18-04-2021,Liabilities,Loans,Debit,Credit Card,Starbucks,3318.69,-926495.1,Dubai
+T0788,04-07-2023,Expense,Miscellaneous,Debit,Cheque,Nike,3755.93,-930251.03,Singapore
+T0789,26-03-2023,Assets,Equipment,Debit,UPI,Nike,4425.84,-934676.87,London
+T0790,04-01-2021,Liabilities,Accounts Payable,Debit,Credit Card,Starbucks,4992.32,-939669.19,Sydney
+T0791,22-12-2021,Assets,Equipment,Debit,Bank Transfer,Microsoft,2120.48,-941789.67,Singapore
+T0792,31-05-2022,Assets,Equipment,Debit,Credit Card,Uber,2773.57,-944563.24,Sydney
+T0793,31-01-2023,Assets,Inventory,Debit,UPI,Adidas,4803.14,-949366.38,New York
+T0794,11-03-2020,Assets,Equipment,Debit,Cash,Starbucks,761.92,-950128.3,Mumbai
+T0795,14-01-2020,Assets,Cash,Debit,Credit Card,Microsoft,206.34,-950334.64,Singapore
+T0796,19-07-2021,Expense,Salaries,Debit,Cash,Adidas,1842.71,-952177.35,London
+T0797,26-06-2021,Assets,Equipment,Debit,Credit Card,Tesla,1355.59,-953532.94,Mumbai
+T0798,07-07-2020,Liabilities,Loans,Debit,Cash,Microsoft,3985.23,-957518.17,London
+T0799,26-09-2022,Revenue,Other Income,Credit,Bank Transfer,Amazon,3680.87,-953837.3,Dubai
+T0800,20-02-2022,Revenue,Sales,Credit,Bank Transfer,Microsoft,4410.98,-949426.32,Sydney
+T0801,03-05-2022,Revenue,Sales,Credit,Cheque,Amazon,3206.05,-946220.27,Singapore
+T0802,22-02-2022,Revenue,Service Income,Credit,Cheque,Amazon,1664.65,-944555.62,Dubai
+T0803,02-11-2020,Assets,Equipment,Debit,Credit Card,Apple,347.55,-944903.17,Singapore
+T0804,15-03-2022,Liabilities,Loans,Debit,Credit Card,Nike,1519.94,-946423.11,Sydney
+T0805,30-10-2020,Expense,Utilities,Debit,Cash,Adidas,2900.06,-949323.17,New York
+T0806,27-01-2023,Liabilities,Accounts Payable,Debit,Cash,Nike,2558.93,-951882.1,Singapore
+T0807,24-09-2020,Expense,Marketing,Debit,Cheque,Tesla,2490.52,-954372.62,Singapore
+T0808,16-03-2023,Expense,Miscellaneous,Debit,Cheque,Starbucks,1306.6,-955679.22,New York
+T0809,29-06-2021,Liabilities,Accounts Payable,Debit,Cheque,Walmart,651.4,-956330.62,Sydney
+T0810,17-05-2022,Assets,Inventory,Debit,Credit Card,Microsoft,1788.17,-958118.79,Singapore
+T0811,19-02-2020,Assets,Cash,Debit,Bank Transfer,Uber,4125.76,-962244.55,Sydney
+T0812,30-06-2023,Expense,Marketing,Debit,Cash,Tesla,1078.46,-963323.01,Mumbai
+T0813,15-11-2020,Revenue,Sales,Credit,Cash,Tesla,4749.81,-958573.2,London
+T0814,12-08-2021,Revenue,Service Income,Credit,Cash,Google,2305.3,-956267.9,New York
+T0815,10-11-2021,Expense,Miscellaneous,Debit,Credit Card,Tesla,2777.48,-959045.38,Mumbai
+T0816,28-01-2023,Liabilities,Loans,Debit,Cash,Nike,2956.72,-962002.1,Singapore
+T0817,14-12-2022,Revenue,Service Income,Credit,Credit Card,Amazon,1491.67,-960510.43,Singapore
+T0818,19-06-2023,Assets,Cash,Debit,UPI,Amazon,426.33,-960936.76,Singapore
+T0819,09-07-2021,Assets,Cash,Debit,Cash,Google,4350.31,-965287.07,Singapore
+T0820,02-03-2022,Expense,Marketing,Debit,Cheque,Walmart,4528.97,-969816.04,Sydney
+T0821,07-05-2023,Revenue,Sales,Credit,Credit Card,Starbucks,4837.28,-964978.76,Dubai
+T0822,30-12-2023,Revenue,Sales,Credit,Credit Card,Starbucks,1594.14,-963384.62,Sydney
+T0823,16-03-2022,Expense,Salaries,Debit,Bank Transfer,Microsoft,1841.35,-965225.97,Mumbai
+T0824,28-04-2021,Assets,Cash,Debit,Bank Transfer,Nike,4462.97,-969688.94,New York
+T0825,10-02-2023,Assets,Cash,Debit,Credit Card,Microsoft,4496.16,-974185.1,Singapore
+T0826,08-10-2020,Revenue,Other Income,Credit,UPI,Starbucks,4806.97,-969378.13,Dubai
+T0827,05-07-2023,Expense,Marketing,Debit,Credit Card,Uber,848.47,-970226.6,Mumbai
+T0828,24-05-2023,Assets,Inventory,Debit,Cheque,Apple,1113.11,-971339.71,London
+T0829,04-04-2023,Expense,Rent,Debit,Bank Transfer,Starbucks,4556.86,-975896.57,Sydney
+T0830,24-10-2020,Expense,Utilities,Debit,Cash,Starbucks,2711.51,-978608.08,Singapore
+T0831,30-08-2020,Expense,Utilities,Debit,Credit Card,Amazon,3850.63,-982458.71,Sydney
+T0832,22-04-2022,Assets,Inventory,Debit,Bank Transfer,Apple,3917.63,-986376.34,New York
+T0833,26-09-2020,Expense,Salaries,Debit,Cheque,Uber,1407.63,-987783.97,Dubai
+T0834,08-06-2023,Expense,Miscellaneous,Debit,Credit Card,Tesla,3468.15,-991252.12,Mumbai
+T0835,11-06-2020,Liabilities,Loans,Debit,Cheque,Uber,2396.94,-993649.06,Singapore
+T0836,04-02-2022,Expense,Marketing,Debit,UPI,Adidas,773.81,-994422.87,London
+T0837,08-04-2021,Revenue,Service Income,Credit,Cash,Google,4755.97,-989666.9,London
+T0838,06-10-2023,Expense,Rent,Debit,Cash,Apple,4642.81,-994309.71,Sydney
+T0839,17-06-2023,Liabilities,Accounts Payable,Debit,UPI,Tesla,2195.02,-996504.73,New York
+T0840,30-05-2023,Liabilities,Accounts Payable,Debit,UPI,Uber,4701.78,-1001206.51,Dubai
+T0841,01-05-2023,Revenue,Other Income,Credit,Cash,Adidas,2338.81,-998867.7,New York
+T0842,18-05-2021,Liabilities,Loans,Debit,Cheque,Nike,2629.02,-1001496.72,Singapore
+T0843,10-04-2020,Expense,Utilities,Debit,UPI,Nike,4433.55,-1005930.27,Mumbai
+T0844,02-08-2022,Expense,Marketing,Debit,Bank Transfer,Uber,4603.26,-1010533.53,Singapore
+T0845,24-11-2022,Expense,Marketing,Debit,UPI,Walmart,3640.97,-1014174.5,New York
+T0846,03-01-2021,Expense,Marketing,Debit,UPI,Microsoft,2309.34,-1016483.84,London
+T0847,18-07-2022,Expense,Marketing,Debit,Cash,Google,1687.97,-1018171.81,Singapore
+T0848,28-12-2023,Expense,Salaries,Debit,Cash,Walmart,3560.51,-1021732.32,Singapore
+T0849,13-01-2022,Revenue,Other Income,Credit,UPI,Starbucks,3099.16,-1018633.16,London
+T0850,14-02-2022,Liabilities,Loans,Debit,Credit Card,Microsoft,2870.91,-1021504.07,Singapore
+T0851,03-11-2020,Expense,Rent,Debit,Credit Card,Amazon,2155.95,-1023660.02,Mumbai
+T0852,02-07-2022,Assets,Equipment,Debit,Credit Card,Walmart,4502.86,-1028162.88,London
+T0853,08-01-2020,Assets,Cash,Debit,UPI,Adidas,4291.51,-1032454.39,Dubai
+T0854,12-01-2020,Liabilities,Loans,Debit,Credit Card,Uber,3331.41,-1035785.8,Sydney
+T0855,19-04-2022,Liabilities,Loans,Debit,Cheque,Uber,132.21,-1035918.01,Dubai
+T0856,23-07-2021,Expense,Salaries,Debit,Credit Card,Apple,369.81,-1036287.82,Mumbai
+T0857,16-03-2020,Expense,Salaries,Debit,Cheque,Uber,1562.36,-1037850.18,New York
+T0858,10-04-2020,Revenue,Service Income,Credit,Credit Card,Apple,3393.24,-1034456.94,Dubai
+T0859,15-09-2023,Expense,Marketing,Debit,Cheque,Microsoft,4664.25,-1039121.19,New York
+T0860,04-09-2021,Assets,Inventory,Debit,UPI,Walmart,3816.37,-1042937.56,Dubai
+T0861,12-05-2020,Assets,Inventory,Debit,Credit Card,Walmart,3503.64,-1046441.2,Mumbai
+T0862,05-11-2021,Liabilities,Loans,Debit,Credit Card,Uber,385.1,-1046826.3,Dubai
+T0863,12-07-2023,Revenue,Service Income,Credit,Cheque,Google,2192.56,-1044633.74,Mumbai
+T0864,15-06-2021,Assets,Cash,Debit,Cheque,Uber,2532.34,-1047166.08,Singapore
+T0865,18-07-2023,Liabilities,Accounts Payable,Debit,Credit Card,Uber,1240.34,-1048406.42,Mumbai
+T0866,31-01-2021,Revenue,Sales,Credit,Cash,Adidas,3164.76,-1045241.66,New York
+T0867,28-02-2021,Liabilities,Accounts Payable,Debit,Cash,Microsoft,1813.29,-1047054.95,Singapore
+T0868,10-03-2021,Revenue,Other Income,Credit,Credit Card,Google,1346.65,-1045708.3,New York
+T0869,22-09-2021,Assets,Equipment,Debit,Cheque,Microsoft,3858.46,-1049566.76,New York
+T0870,05-11-2023,Assets,Inventory,Debit,UPI,Uber,3118.37,-1052685.13,New York
+T0871,25-12-2020,Expense,Utilities,Debit,Bank Transfer,Adidas,4589.2,-1057274.33,New York
+T0872,15-08-2023,Expense,Marketing,Debit,Credit Card,Adidas,4471.09,-1061745.42,Dubai
+T0873,17-11-2021,Liabilities,Accounts Payable,Debit,Cash,Starbucks,1566.78,-1063312.2,Singapore
+T0874,20-10-2023,Assets,Equipment,Debit,Cheque,Amazon,1120.49,-1064432.69,Singapore
+T0875,10-11-2021,Assets,Cash,Debit,Credit Card,Google,4219.62,-1068652.31,Mumbai
+T0876,07-02-2022,Expense,Miscellaneous,Debit,Cheque,Nike,1018.16,-1069670.47,New York
+T0877,23-09-2021,Assets,Equipment,Debit,Cash,Google,2127.96,-1071798.43,Sydney
+T0878,01-05-2021,Assets,Inventory,Debit,Bank Transfer,Tesla,2672.99,-1074471.42,London
+T0879,17-08-2020,Assets,Cash,Debit,Credit Card,Walmart,2274.49,-1076745.91,New York
+T0880,15-09-2022,Expense,Rent,Debit,Bank Transfer,Adidas,3688.96,-1080434.87,Dubai
+T0881,27-09-2021,Assets,Cash,Debit,Cash,Starbucks,3415.91,-1083850.78,London
+T0882,24-02-2021,Revenue,Service Income,Credit,UPI,Starbucks,667.6,-1083183.18,Mumbai
+T0883,31-03-2020,Revenue,Service Income,Credit,UPI,Amazon,605.2,-1082577.98,Singapore
+T0884,01-10-2021,Revenue,Other Income,Credit,Bank Transfer,Tesla,1672.31,-1080905.67,London
+T0885,09-08-2021,Assets,Equipment,Debit,Bank Transfer,Adidas,3388.51,-1084294.18,Mumbai
+T0886,01-11-2020,Expense,Utilities,Debit,Cash,Amazon,4795.66,-1089089.84,Dubai
+T0887,18-11-2022,Revenue,Sales,Credit,Cheque,Microsoft,2791.89,-1086297.95,Mumbai
+T0888,16-10-2020,Assets,Equipment,Debit,Credit Card,Apple,449.09,-1086747.04,Dubai
+T0889,24-11-2021,Liabilities,Loans,Debit,Credit Card,Amazon,2406.6,-1089153.64,Singapore
+T0890,13-04-2020,Revenue,Service Income,Credit,Cash,Walmart,2189.68,-1086963.96,London
+T0891,14-12-2023,Liabilities,Accounts Payable,Debit,Bank Transfer,Microsoft,4105.47,-1091069.43,Singapore
+T0892,05-10-2023,Revenue,Service Income,Credit,Cheque,Apple,555.29,-1090514.14,Singapore
+T0893,17-08-2022,Revenue,Service Income,Credit,Bank Transfer,Adidas,2405.67,-1088108.47,London
+T0894,21-10-2020,Assets,Inventory,Debit,UPI,Apple,3528.11,-1091636.58,Singapore
+T0895,07-11-2021,Assets,Inventory,Debit,UPI,Amazon,420.29,-1092056.87,New York
+T0896,20-12-2021,Liabilities,Accounts Payable,Debit,Credit Card,Google,3862.91,-1095919.78,Dubai
+T0897,22-03-2023,Expense,Miscellaneous,Debit,Cash,Nike,4106.01,-1100025.79,New York
+T0898,29-10-2021,Revenue,Service Income,Credit,Cheque,Adidas,2064,-1097961.79,Sydney
+T0899,03-05-2021,Expense,Miscellaneous,Debit,Credit Card,Adidas,1980.7,-1099942.49,Mumbai
+T0900,02-03-2021,Liabilities,Accounts Payable,Debit,Cheque,Microsoft,2768.18,-1102710.67,London
+T0901,20-12-2020,Revenue,Other Income,Credit,Cheque,Adidas,660.18,-1102050.49,Dubai
+T0902,06-08-2022,Assets,Equipment,Debit,Cash,Adidas,963.25,-1103013.74,Sydney
+T0903,22-05-2020,Revenue,Other Income,Credit,Cheque,Nike,1704.3,-1101309.44,Singapore
+T0904,14-09-2023,Revenue,Sales,Credit,Credit Card,Apple,4447.58,-1096861.86,Singapore
+T0905,01-01-2020,Expense,Rent,Debit,UPI,Starbucks,1528.37,-1098390.23,Dubai
+T0906,29-03-2023,Liabilities,Loans,Debit,Credit Card,Microsoft,1568.7,-1099958.93,Singapore
+T0907,15-09-2021,Liabilities,Accounts Payable,Debit,Cash,Uber,139.78,-1100098.71,Dubai
+T0908,07-04-2022,Expense,Utilities,Debit,Cash,Microsoft,4515.27,-1104613.98,New York
+T0909,02-01-2020,Assets,Cash,Debit,Bank Transfer,Amazon,1252.68,-1105866.66,Singapore
+T0910,23-04-2023,Liabilities,Accounts Payable,Debit,UPI,Nike,1969.67,-1107836.33,Dubai
+T0911,08-03-2021,Expense,Marketing,Debit,Credit Card,Tesla,2821.57,-1110657.9,Mumbai
+T0912,04-05-2022,Expense,Utilities,Debit,Credit Card,Apple,156.85,-1110814.75,Singapore
+T0913,02-02-2020,Expense,Marketing,Debit,UPI,Apple,514.85,-1111329.6,Singapore
+T0914,01-05-2022,Liabilities,Accounts Payable,Debit,Cheque,Apple,2326.53,-1113656.13,Sydney
+T0915,04-02-2023,Liabilities,Accounts Payable,Debit,Bank Transfer,Tesla,1010.38,-1114666.51,Dubai
+T0916,16-01-2020,Liabilities,Loans,Debit,Cheque,Google,2113.11,-1116779.62,Dubai
+T0917,26-03-2023,Assets,Cash,Debit,Cash,Uber,2468.01,-1119247.63,Mumbai
+T0918,19-08-2020,Liabilities,Loans,Debit,Credit Card,Starbucks,4919.54,-1124167.17,Mumbai
+T0919,10-08-2022,Revenue,Other Income,Credit,Cheque,Walmart,1301.63,-1122865.54,Singapore
+T0920,21-09-2023,Revenue,Other Income,Credit,Cheque,Uber,1631.25,-1121234.29,New York
+T0921,04-12-2021,Revenue,Service Income,Credit,UPI,Starbucks,4539.67,-1116694.62,Dubai
+T0922,09-11-2021,Liabilities,Accounts Payable,Debit,Bank Transfer,Google,920.79,-1117615.41,Singapore
+T0923,08-05-2023,Assets,Equipment,Debit,Cheque,Google,400.95,-1118016.36,Sydney
+T0924,30-03-2023,Expense,Miscellaneous,Debit,Cash,Google,4063.59,-1122079.95,Dubai
+T0925,25-02-2020,Assets,Inventory,Debit,Cash,Apple,2577.42,-1124657.37,Mumbai
+T0926,31-05-2021,Expense,Miscellaneous,Debit,Bank Transfer,Google,4303.51,-1128960.88,New York
+T0927,16-08-2020,Expense,Miscellaneous,Debit,Credit Card,Adidas,1911.86,-1130872.74,London
+T0928,19-06-2021,Expense,Marketing,Debit,Credit Card,Starbucks,4323.87,-1135196.61,Mumbai
+T0929,21-06-2020,Expense,Miscellaneous,Debit,Credit Card,Adidas,3788.53,-1138985.14,Sydney
+T0930,23-02-2022,Expense,Marketing,Debit,Credit Card,Tesla,2931.01,-1141916.15,Mumbai
+T0931,21-04-2020,Assets,Cash,Debit,Cash,Apple,2373.67,-1144289.82,Sydney
+T0932,09-09-2021,Liabilities,Loans,Debit,UPI,Nike,2425.49,-1146715.31,London
+T0933,22-12-2022,Liabilities,Loans,Debit,Bank Transfer,Adidas,1971.82,-1148687.13,Mumbai
+T0934,21-12-2022,Revenue,Sales,Credit,Cheque,Microsoft,4785.3,-1143901.83,Sydney
+T0935,04-06-2023,Assets,Inventory,Debit,Bank Transfer,Google,4031.35,-1147933.18,Mumbai
+T0936,02-09-2023,Liabilities,Accounts Payable,Debit,Credit Card,Uber,3875.44,-1151808.62,Dubai
+T0937,22-11-2021,Expense,Utilities,Debit,Cheque,Amazon,3396.73,-1155205.35,New York
+T0938,25-01-2020,Liabilities,Loans,Debit,Cheque,Walmart,3458.95,-1158664.3,Mumbai
+T0939,25-03-2021,Assets,Inventory,Debit,Credit Card,Amazon,216.13,-1158880.43,New York
+T0940,26-04-2020,Expense,Miscellaneous,Debit,Cash,Walmart,523.29,-1159403.72,Dubai
+T0941,23-09-2020,Liabilities,Loans,Debit,Cash,Apple,1341.35,-1160745.07,Sydney
+T0942,14-09-2023,Revenue,Other Income,Credit,UPI,Google,3869.86,-1156875.21,Singapore
+T0943,29-09-2023,Assets,Inventory,Debit,Credit Card,Walmart,1458.71,-1158333.92,New York
+T0944,22-02-2022,Liabilities,Accounts Payable,Debit,Cash,Google,4782.47,-1163116.39,Mumbai
+T0945,30-12-2020,Liabilities,Loans,Debit,UPI,Tesla,3090.48,-1166206.87,London
+T0946,14-08-2023,Liabilities,Loans,Debit,Credit Card,Starbucks,3866.67,-1170073.54,London
+T0947,11-06-2023,Revenue,Service Income,Credit,Bank Transfer,Walmart,270.82,-1169802.72,New York
+T0948,16-03-2023,Assets,Inventory,Debit,Cash,Adidas,829.39,-1170632.11,Singapore
+T0949,02-01-2020,Revenue,Other Income,Credit,UPI,Google,842.88,-1169789.23,Mumbai
+T0950,12-03-2022,Revenue,Other Income,Credit,UPI,Adidas,2236.68,-1167552.55,Singapore
+T0951,23-05-2020,Expense,Salaries,Debit,UPI,Adidas,693.9,-1168246.45,Dubai
+T0952,05-01-2022,Assets,Equipment,Debit,Bank Transfer,Nike,370.45,-1168616.9,Singapore
+T0953,04-07-2020,Assets,Equipment,Debit,Bank Transfer,Walmart,4221.79,-1172838.69,Mumbai
+T0954,19-08-2023,Expense,Rent,Debit,Cheque,Amazon,4840.81,-1177679.5,Singapore
+T0955,26-01-2021,Assets,Equipment,Debit,UPI,Walmart,3190.02,-1180869.52,Mumbai
+T0956,23-09-2022,Revenue,Other Income,Credit,UPI,Tesla,785.72,-1180083.8,London
+T0957,21-02-2020,Expense,Marketing,Debit,UPI,Walmart,3984.42,-1184068.22,Singapore
+T0958,22-09-2021,Liabilities,Accounts Payable,Debit,Cash,Amazon,1762.5,-1185830.72,Mumbai
+T0959,28-03-2020,Liabilities,Loans,Debit,Credit Card,Starbucks,2346.01,-1188176.73,Singapore
+T0960,03-01-2023,Expense,Miscellaneous,Debit,Credit Card,Walmart,280.7,-1188457.43,London
+T0961,28-09-2022,Revenue,Service Income,Credit,Cheque,Amazon,1289.14,-1187168.29,Singapore
+T0962,24-09-2020,Revenue,Sales,Credit,Cash,Google,4121.62,-1183046.67,New York
+T0963,23-07-2022,Expense,Miscellaneous,Debit,Cash,Walmart,659.48,-1183706.15,Dubai
+T0964,14-06-2023,Expense,Salaries,Debit,Credit Card,Nike,1752.98,-1185459.13,Singapore
+T0965,21-10-2023,Liabilities,Accounts Payable,Debit,Cash,Uber,2774.84,-1188233.97,Mumbai
+T0966,12-03-2021,Revenue,Other Income,Credit,Credit Card,Microsoft,409.79,-1187824.18,Mumbai
+T0967,16-10-2020,Liabilities,Loans,Debit,Bank Transfer,Starbucks,908.53,-1188732.71,London
+T0968,06-04-2023,Revenue,Sales,Credit,Cash,Uber,1943.04,-1186789.67,London
+T0969,02-02-2020,Liabilities,Loans,Debit,Cash,Amazon,979.12,-1187768.79,New York
+T0970,18-12-2023,Assets,Inventory,Debit,UPI,Apple,1110.19,-1188878.98,Singapore
+T0971,08-07-2021,Liabilities,Accounts Payable,Debit,Credit Card,Apple,3091.64,-1191970.62,New York
+T0972,06-05-2023,Expense,Marketing,Debit,Cheque,Walmart,3173.24,-1195143.86,Mumbai
+T0973,13-12-2021,Liabilities,Loans,Debit,Cheque,Tesla,1040.32,-1196184.18,Dubai
+T0974,14-07-2020,Assets,Equipment,Debit,Cheque,Tesla,2374.66,-1198558.84,Singapore
+T0975,12-09-2023,Expense,Utilities,Debit,Cash,Tesla,652.13,-1199210.97,London
+T0976,04-11-2023,Liabilities,Accounts Payable,Debit,Credit Card,Apple,3383.7,-1202594.67,New York
+T0977,20-04-2020,Assets,Inventory,Debit,Credit Card,Nike,1331.77,-1203926.44,Dubai
+T0978,17-07-2022,Revenue,Sales,Credit,Cash,Starbucks,961.85,-1202964.59,New York
+T0979,20-09-2022,Revenue,Sales,Credit,Credit Card,Adidas,3004.26,-1199960.33,Mumbai
+T0980,08-05-2022,Expense,Utilities,Debit,Credit Card,Walmart,1698.05,-1201658.38,New York
+T0981,30-04-2021,Liabilities,Loans,Debit,UPI,Tesla,460.3,-1202118.68,Dubai
+T0982,19-09-2022,Revenue,Service Income,Credit,Credit Card,Tesla,4646.65,-1197472.03,Sydney
+T0983,30-12-2020,Liabilities,Accounts Payable,Debit,Credit Card,Adidas,3627.12,-1201099.15,Singapore
+T0984,04-01-2022,Assets,Cash,Debit,Bank Transfer,Apple,257.26,-1201356.41,Dubai
+T0985,02-05-2020,Assets,Cash,Debit,Cash,Adidas,2347.04,-1203703.45,London
+T0986,04-12-2021,Expense,Utilities,Debit,Cheque,Apple,3968.78,-1207672.23,Singapore
+T0987,06-06-2023,Expense,Miscellaneous,Debit,Cheque,Tesla,523.72,-1208195.95,Dubai
+T0988,28-09-2022,Expense,Miscellaneous,Debit,UPI,Adidas,1467.94,-1209663.89,Singapore
+T0989,26-05-2022,Expense,Rent,Debit,Bank Transfer,Nike,2939.39,-1212603.28,Dubai
+T0990,01-11-2020,Revenue,Service Income,Credit,Cash,Amazon,4957.24,-1207646.04,Singapore
+T0991,29-10-2022,Revenue,Service Income,Credit,Cheque,Nike,2448.42,-1205197.62,Singapore
+T0992,19-07-2020,Liabilities,Accounts Payable,Debit,Credit Card,Walmart,2836.59,-1208034.21,New York
+T0993,20-11-2023,Liabilities,Loans,Debit,Credit Card,Microsoft,1549.37,-1209583.58,Singapore
+T0994,04-07-2020,Revenue,Service Income,Credit,Bank Transfer,Apple,3546.19,-1206037.39,Dubai
+T0995,10-04-2023,Revenue,Service Income,Credit,UPI,Apple,4383.58,-1201653.81,Sydney
+T0996,13-01-2021,Assets,Equipment,Debit,UPI,Amazon,4315.87,-1205969.68,New York
+T0997,27-02-2022,Assets,Equipment,Debit,Cash,Google,2186.92,-1208156.6,Mumbai
+T0998,30-11-2023,Expense,Salaries,Debit,Cheque,Microsoft,3705.23,-1211861.83,New York
+T0999,20-11-2022,Assets,Cash,Debit,Cash,Nike,1891.4,-1213753.23,Dubai
+T1000,24-03-2020,Assets,Inventory,Debit,Credit Card,Starbucks,3553.88,-1217307.11,Dubai
